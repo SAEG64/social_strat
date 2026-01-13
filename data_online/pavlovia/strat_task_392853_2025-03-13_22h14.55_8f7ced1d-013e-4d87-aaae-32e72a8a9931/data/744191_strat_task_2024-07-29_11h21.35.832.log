@@ -1,0 +1,1452 @@
+2.3862 	ERROR 	Support for the `sounddevice` audio backend is not available this session. Please install `psychopy-sounddevice` and restart the session to enable support.
+9.0341 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000022C400ED160>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000022C400ED100>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000022C400E0E80>, gamma=None, gammaErrorPolicy='raise', lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000022C443DF460>, multiSample=False, name='window1', numSamples=2, pos=(0, 0), screen=0, size=array([2560, 1440]), stencilBits=8, stereo=False, units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+9.0343 	EXP 	window1: mouseVisible = True
+9.0344 	EXP 	window1: backgroundImage = ''
+9.0344 	EXP 	window1: backgroundFit = 'none'
+9.0347 	EXP 	window1: mouseVisible = False
+9.0347 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+9.0348 	EXP 	window1: recordFrameIntervals = False
+9.1978 	EXP 	window1: recordFrameIntervals = True
+9.3816 	EXP 	Screen (0) actual frame rate measured at 59.95Hz
+9.3817 	EXP 	window1: recordFrameIntervals = False
+11.9648 	EXP 	Created hello = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='hello', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+12.1415 	EXP 	Created tell_instr = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='tell_instr', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+12.1474 	EXP 	Created instr_guide = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='instr_guide', opacity=1.0, ori=0.0, pos=array([0.  , 0.45]), rgb=UNKNOWN, text="'left' key: back     'right' key: next", units='height', win=Window(...), wrapWidth=1)
+13.5502 	EXP 	Created instr_page1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_1.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page1', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+15.1053 	EXP 	Created instr_page2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_2.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page2', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+16.8636 	EXP 	Created instr_page3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_3.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page3', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+18.1302 	EXP 	Created instr_page4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_4.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page4', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+19.5880 	EXP 	Created instr_page5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_5.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page5', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+21.1498 	EXP 	Created instr_page6 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_6.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page6', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+22.6639 	EXP 	Created instr_page7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_7.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page7', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+24.0426 	EXP 	Created instr_page8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_8.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page8', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+25.7015 	EXP 	Created instr_page9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_9.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page9', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+27.0973 	EXP 	Created instr_page10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-11.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_10.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page10', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+28.7504 	EXP 	Created instr_page11 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-12.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_11.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page11', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+30.1727 	EXP 	Created instr_page12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-13.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_12.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page12', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+31.8786 	EXP 	Created instr_page13 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-14.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_13.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page13', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+33.3012 	EXP 	Created instr_page14 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-15.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_14.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page14', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+34.9952 	EXP 	Created instr_page15 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-16.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_15.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page15', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+36.2545 	EXP 	Created instr_page16 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-17.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_16.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page16', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+37.6896 	EXP 	Created instr_page17 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-18.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_17.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page17', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+38.9155 	EXP 	Created instr_page18 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-19.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_18.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page18', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+40.3501 	EXP 	Created instr_page19 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-20.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_19.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page19', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+41.8512 	EXP 	Created instr_page20 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-21.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_20.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page20', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+45.2696 	EXP 	Created instr_page21 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-22.0, flipHoriz=False, flipVert=False, image='resources/comp_task_instruction_FINr_21.jpeg', interpolate=True, mask=None, maskParams=None, name='instr_page21', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+45.4879 	EXP 	Created instfin_info = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='instfin_info', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+45.5469 	EXP 	Created tell_contr = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='tell_contr', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+46.0995 	EXP 	Created contr_q1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, image='resources/control_questions_1.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q1', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+46.6357 	EXP 	Created contr_q2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, image='resources/control_questions_2.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q2', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+47.1490 	EXP 	Created contr_q3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/control_questions_3.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q3', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+47.7129 	EXP 	Created contr_q4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/control_questions_4.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q4', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+48.3980 	EXP 	Created contr_q5 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/control_questions_5.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q5', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+48.8983 	EXP 	Created contr_q6 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, flipHoriz=False, flipVert=False, image='resources/control_questions_6.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q6', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+49.4327 	EXP 	Created contr_q7 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, flipHoriz=False, flipVert=False, image='resources/control_questions_7.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q7', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+49.9496 	EXP 	Created contr_q8 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, flipHoriz=False, flipVert=False, image='resources/control_questions_8.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q8', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+50.6550 	EXP 	Created contr_q9 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, flipHoriz=False, flipVert=False, image='resources/control_questions_9.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q9', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+51.1895 	EXP 	Created contr_q10 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, flipHoriz=False, flipVert=False, image='resources/control_questions_10.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q10', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+51.6953 	EXP 	Created contr_q11 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-11.0, flipHoriz=False, flipVert=False, image='resources/control_questions_11.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q11', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+52.2079 	EXP 	Created contr_q12 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-12.0, flipHoriz=False, flipVert=False, image='resources/control_questions_12.jpeg', interpolate=True, mask=None, maskParams=None, name='contr_q12', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([1.4224, 0.8   ]), texRes=128.0, units='height', win=Window(...))
+52.2151 	EXP 	Created contrfin_info = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='contrfin_info', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+52.3290 	EXP 	Created countdown3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='countdown3', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Experiment starts in 3', units='height', win=Window(...), wrapWidth=1)
+52.3537 	EXP 	Created countdown2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='countdown2', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Experiment starts in 2', units='height', win=Window(...), wrapWidth=1)
+52.3574 	EXP 	Created countdown1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='countdown1', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Experiment starts in 1', units='height', win=Window(...), wrapWidth=1)
+52.3624 	EXP 	Created go = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='go', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Go!', units='height', win=Window(...), wrapWidth=1)
+52.3825 	EXP 	Created new_forest = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05999999999999999, italic=False, languageStyle='LTR', name='new_forest', opacity=1.0, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='New forest/new game', units='height', win=Window(...), wrapWidth=1)
+52.3925 	EXP 	Created left_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='left_text', opacity=1.0, ori=0.0, pos=array([-0.4 ,  0.25]), rgb=UNKNOWN, text='bad weather', units='height', win=Window(...), wrapWidth=1)
+52.3968 	EXP 	Created right_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='right_text', opacity=1.0, ori=0.0, pos=array([0.4 , 0.25]), rgb=UNKNOWN, text='good weather', units='height', win=Window(...), wrapWidth=1)
+52.6562 	EXP 	Created weather01 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/weather01.png', interpolate=True, mask=None, maskParams=None, name='weather01', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+52.9032 	EXP 	Created weather02 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/weather02.png', interpolate=True, mask=None, maskParams=None, name='weather02', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+53.1671 	EXP 	Created weather03 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/weather03.png', interpolate=True, mask=None, maskParams=None, name='weather03', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+53.1726 	EXP 	Created othr_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-6.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([ 1.        ,  0.29411765, -1.        ]), lineColorSpace='rgb', lineRGB=array([ 1.        ,  0.29411765, -1.        ]), lineWidth=5.0, name='othr_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+53.1742 	EXP 	Created othr_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='othr_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+53.1757 	EXP 	Created othr_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-8.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='othr_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+53.1772 	EXP 	Created self_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-9.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([-1., -1.,  1.]), lineColorSpace='rgb', lineRGB=array([-1, -1,  1]), lineWidth=5.0, name='self_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.3]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+53.1786 	EXP 	Created self_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-10.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='self_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+53.1802 	EXP 	Created self_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-11.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='self_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+53.1815 	EXP 	Created put_fixation = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='put_fixation', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+53.2267 	EXP 	Created new_day = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05999999999999999, italic=False, languageStyle='LTR', name='new_day', opacity=1.0, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Day Nr.', units='height', win=Window(...), wrapWidth=1)
+53.2355 	EXP 	Created t_left_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='t_left_text', opacity=1.0, ori=0.0, pos=array([-0.4 ,  0.25]), rgb=UNKNOWN, text='left weather', units='height', win=Window(...), wrapWidth=1)
+53.2411 	EXP 	Created t_right_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='t_right_text', opacity=1.0, ori=0.0, pos=array([0.4 , 0.25]), rgb=UNKNOWN, text='right weather', units='height', win=Window(...), wrapWidth=1)
+53.4770 	EXP 	Created t_weather01 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/weather01.png', interpolate=True, mask=None, maskParams=None, name='t_weather01', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+53.7218 	EXP 	Created t_weather01_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/weather01_alone.png', interpolate=True, mask=None, maskParams=None, name='t_weather01_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+53.9542 	EXP 	Created t_weather02 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/weather02.png', interpolate=True, mask=None, maskParams=None, name='t_weather02', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+54.1962 	EXP 	Created t_weather02_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, flipHoriz=False, flipVert=False, image='resources/weather02_alone.png', interpolate=True, mask=None, maskParams=None, name='t_weather02_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+54.4443 	EXP 	Created t_weather03 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, flipHoriz=False, flipVert=False, image='resources/weather03.png', interpolate=True, mask=None, maskParams=None, name='t_weather03', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+54.7123 	EXP 	Created t_weather03_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, flipHoriz=False, flipVert=False, image='resources/weather03_alone.png', interpolate=True, mask=None, maskParams=None, name='t_weather03_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+54.7467 	EXP 	Created t_attack = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-9.0, fillColor=array([ 1, -1, -1]), fillColorSpace='rgb', fillRGB=array([ 1, -1, -1]), interpolate=True, lineColor=array([ 1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([ 1, -1, -1]), lineWidth=1.0, name='t_attack', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.1, 0.1]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+54.7483 	EXP 	Created t_othr_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-10.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([ 1.        ,  0.29411765, -1.        ]), lineColorSpace='rgb', lineRGB=array([ 1.        ,  0.29411765, -1.        ]), lineWidth=5.0, name='t_othr_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+54.7500 	EXP 	Created t_othr_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-11.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='t_othr_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+54.7516 	EXP 	Created t_othr_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-12.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='t_othr_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+54.7530 	EXP 	Created t_self_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-13.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([-1., -1.,  1.]), lineColorSpace='rgb', lineRGB=array([-1, -1,  1]), lineWidth=5.0, name='t_self_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.3]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+54.7545 	EXP 	Created t_self_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-14.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='t_self_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+54.7560 	EXP 	Created t_self_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-15.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='t_self_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+54.7591 	EXP 	Created c_new_day = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05999999999999999, italic=False, languageStyle='LTR', name='c_new_day', opacity=1.0, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Day Nr.', units='height', win=Window(...), wrapWidth=1)
+54.7617 	EXP 	Created c_left_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='c_left_text', opacity=1.0, ori=0.0, pos=array([-0.4 ,  0.25]), rgb=UNKNOWN, text='left weather', units='height', win=Window(...), wrapWidth=1)
+54.7644 	EXP 	Created c_right_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.029999999999999995, italic=False, languageStyle='LTR', name='c_right_text', opacity=1.0, ori=0.0, pos=array([0.4 , 0.25]), rgb=UNKNOWN, text='right weather', units='height', win=Window(...), wrapWidth=1)
+55.0268 	EXP 	Created c_weather01 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/weather01.png', interpolate=True, mask=None, maskParams=None, name='c_weather01', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+55.4313 	EXP 	Created c_weather01_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/weather01_alone.png', interpolate=True, mask=None, maskParams=None, name='c_weather01_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+55.6578 	EXP 	Created c_weather02 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/weather02.png', interpolate=True, mask=None, maskParams=None, name='c_weather02', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+55.8979 	EXP 	Created c_weather02_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, flipHoriz=False, flipVert=False, image='resources/weather02_alone.png', interpolate=True, mask=None, maskParams=None, name='c_weather02_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+56.1418 	EXP 	Created c_weather03 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, flipHoriz=False, flipVert=False, image='resources/weather03.png', interpolate=True, mask=None, maskParams=None, name='c_weather03', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+56.3866 	EXP 	Created c_weather03_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, flipHoriz=False, flipVert=False, image='resources/weather03_alone.png', interpolate=True, mask=None, maskParams=None, name='c_weather03_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+56.4149 	EXP 	Created c_attack = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-9.0, fillColor=array([ 1, -1, -1]), fillColorSpace='rgb', fillRGB=array([ 1, -1, -1]), interpolate=True, lineColor=array([ 1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([ 1, -1, -1]), lineWidth=1.0, name='c_attack', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.1, 0.1]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+56.4177 	EXP 	Created c_othr_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-10.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([ 1.        ,  0.29411765, -1.        ]), lineColorSpace='rgb', lineRGB=array([ 1.        ,  0.29411765, -1.        ]), lineWidth=5.0, name='c_othr_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+56.4194 	EXP 	Created c_othr_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-11.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='c_othr_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+56.4211 	EXP 	Created c_othr_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-12.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='c_othr_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+56.4227 	EXP 	Created c_self_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-13.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([-1., -1.,  1.]), lineColorSpace='rgb', lineRGB=array([-1, -1,  1]), lineWidth=5.0, name='c_self_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.3]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+56.4241 	EXP 	Created c_self_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-14.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='c_self_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+56.4256 	EXP 	Created c_self_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-15.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='c_self_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+56.4959 	EXP 	Created c_choice_self = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-16.0, flipHoriz=False, flipVert=False, image='resources/choice_s.png', interpolate=True, mask=None, maskParams=None, name='c_choice_self', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.45, 0.45]), texRes=128.0, units='height', win=Window(...))
+56.4986 	EXP 	Created o_new_day = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05999999999999999, italic=False, languageStyle='LTR', name='o_new_day', opacity=1.0, ori=0.0, pos=array([0. , 0.4]), rgb=UNKNOWN, text='Day Nr.', units='height', win=Window(...), wrapWidth=1)
+56.7569 	EXP 	Created o_weather01 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, flipHoriz=False, flipVert=False, image='resources/weather01.png', interpolate=True, mask=None, maskParams=None, name='o_weather01', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+57.0130 	EXP 	Created o_weather01_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, flipHoriz=False, flipVert=False, image='resources/weather01_alone.png', interpolate=True, mask=None, maskParams=None, name='o_weather01_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+57.3606 	EXP 	Created o_weather02 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, flipHoriz=False, flipVert=False, image='resources/weather02.png', interpolate=True, mask=None, maskParams=None, name='o_weather02', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+57.5991 	EXP 	Created o_weather02_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, flipHoriz=False, flipVert=False, image='resources/weather03_alone.png', interpolate=True, mask=None, maskParams=None, name='o_weather02_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+57.8424 	EXP 	Created o_weather03 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, flipHoriz=False, flipVert=False, image='resources/weather03.png', interpolate=True, mask=None, maskParams=None, name='o_weather03', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+58.1039 	EXP 	Created o_weather03_alone = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, flipHoriz=False, flipVert=False, image='resources/weather02_alone.png', interpolate=True, mask=None, maskParams=None, name='o_weather03_alone', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+58.1069 	EXP 	Created o_attack = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-7.0, fillColor=array([ 1, -1, -1]), fillColorSpace='rgb', fillRGB=array([ 1, -1, -1]), interpolate=True, lineColor=array([ 1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([ 1, -1, -1]), lineWidth=1.0, name='o_attack', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.1, 0.1]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+58.3523 	EXP 	Created fora_fail = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-8.0, flipHoriz=False, flipVert=False, image='resources/fora_fail.png', interpolate=True, mask=None, maskParams=None, name='fora_fail', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+58.6102 	EXP 	Created weather01_succ = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-9.0, flipHoriz=False, flipVert=False, image='resources/weather01_succ.png', interpolate=True, mask=None, maskParams=None, name='weather01_succ', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+58.8509 	EXP 	Created weather01_succ_other = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-10.0, flipHoriz=False, flipVert=False, image='resources/weather01_succ_other.png', interpolate=True, mask=None, maskParams=None, name='weather01_succ_other', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+59.1985 	EXP 	Created weather01_succ_both = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-11.0, flipHoriz=False, flipVert=False, image='resources/weather01_succ_both.png', interpolate=True, mask=None, maskParams=None, name='weather01_succ_both', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+59.4450 	EXP 	Created weather02_succ = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-12.0, flipHoriz=False, flipVert=False, image='resources/weather02_succ.png', interpolate=True, mask=None, maskParams=None, name='weather02_succ', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+59.6743 	EXP 	Created weather02_succ_other = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-13.0, flipHoriz=False, flipVert=False, image='resources/weather02_succ_other.png', interpolate=True, mask=None, maskParams=None, name='weather02_succ_other', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+59.9047 	EXP 	Created weather02_succ_both = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-14.0, flipHoriz=False, flipVert=False, image='resources/weather02_succ_both.png', interpolate=True, mask=None, maskParams=None, name='weather02_succ_both', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+60.1477 	EXP 	Created weather03_succ = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-15.0, flipHoriz=False, flipVert=False, image='resources/weather03_succ.png', interpolate=True, mask=None, maskParams=None, name='weather03_succ', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+60.3942 	EXP 	Created weather03_succ_other = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-16.0, flipHoriz=False, flipVert=False, image='resources/weather03_succ_other.png', interpolate=True, mask=None, maskParams=None, name='weather03_succ_other', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+60.6504 	EXP 	Created weather03_succ_both = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-17.0, flipHoriz=False, flipVert=False, image='resources/weather03_succ_both.png', interpolate=True, mask=None, maskParams=None, name='weather03_succ_both', opacity=1.0, ori=0.0, pos=array([-1., -1.]), size=array([0.3, 0.3]), texRes=128.0, units='height', win=Window(...))
+60.6900 	EXP 	Created o_othr_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-18.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([ 1.        ,  0.29411765, -1.        ]), lineColorSpace='rgb', lineRGB=array([ 1.        ,  0.29411765, -1.        ]), lineWidth=5.0, name='o_othr_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+60.6919 	EXP 	Created o_othr_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-19.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='o_othr_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+60.6936 	EXP 	Created o_othr_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-20.0, fillColor=array([ 1.        ,  0.29411765, -1.        ]), fillColorSpace='rgb', fillRGB=array([ 1.        ,  0.29411765, -1.        ]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='o_othr_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.2 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+60.6952 	EXP 	Created o_self_lp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-21.0, fillColor=array([-1, -1, -1]), fillColorSpace='rgb', fillRGB=array([-1, -1, -1]), interpolate=True, lineColor=array([-1., -1.,  1.]), lineColorSpace='rgb', lineRGB=array([-1, -1,  1]), lineWidth=5.0, name='o_self_lp', opacity=1.0, ori=0.0, pos=array([ 0. , -0.3]), size=array([0.4453, 0.06  ]), units='height', vertices=ndarray(...), win=Window(...))
+60.6968 	EXP 	Created o_self_one = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-22.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='o_self_one', opacity=1.0, ori=0.0, pos=array([-0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+60.6984 	EXP 	Created o_self_two = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-23.0, fillColor=array([-1, -1,  1]), fillColorSpace='rgb', fillRGB=array([-1, -1,  1]), interpolate=True, lineColor=array([-1., -1., -1.]), lineColorSpace='rgb', lineRGB=array([-1, -1, -1]), lineWidth=3.0, name='o_self_two', opacity=1.0, ori=0.0, pos=array([ 0.11, -0.3 ]), size=array([0.22, 0.05]), units='height', vertices=ndarray(...), win=Window(...))
+60.7341 	EXP 	Created choice_self = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-24.0, flipHoriz=False, flipVert=False, image='resources/choice_s.png', interpolate=True, mask=None, maskParams=None, name='choice_self', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.45, 0.45]), texRes=128.0, units='height', win=Window(...))
+60.7925 	EXP 	Created choice_othr = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-25.0, flipHoriz=False, flipVert=False, image='resources/choice_o.png', interpolate=True, mask=None, maskParams=None, name='choice_othr', opacity=1.0, ori=0.0, pos=array([0., 0.]), size=array([0.5, 0.5]), texRes=128.0, units='height', win=Window(...))
+60.8446 	EXP 	Created gain_self = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1.,  1.]), colorSpace='rgb', contrast=1.0, depth=-26.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='gain_self', opacity=1.0, ori=0.0, pos=array([-1., -1.]), rgb=UNKNOWN, text='s_payoff', units='height', win=Window(...), wrapWidth=1)
+60.8595 	EXP 	Created gain_othr = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([ 1.        ,  0.29411765, -1.        ]), colorSpace='rgb', contrast=1.0, depth=-27.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='gain_othr', opacity=1.0, ori=0.0, pos=array([-1., -1.]), rgb=UNKNOWN, text='o_payoff', units='height', win=Window(...), wrapWidth=1)
+60.9236 	EXP 	Created setfin_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='setfin_text', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+61.0101 	EXP 	tell_consent: autoLog = True
+61.0101 	EXP 	hello: autoDraw = True
+128.2892 	DATA 	Keypress: space
+128.2938 	EXP 	hello: autoDraw = False
+128.2938 	EXP 	tell_consent: autoDraw = True
+129.4361 	DATA 	Keypress: space
+129.4483 	EXP 	tell_consent: autoDraw = False
+129.4483 	EXP 	tell_instr: autoDraw = True
+130.4796 	EXP 	Created sequence: random, trialTypes=1, nReps=999, seed=None
+130.4845 	EXP 	New trial (rep=0, index=0): None
+130.4933 	EXP 	Created sequence: random, trialTypes=1, nReps=999, seed=None
+130.4958 	EXP 	New trial (rep=0, index=0): None
+130.5027 	EXP 	Created sequence: random, trialTypes=1, nReps=999, seed=None
+130.5051 	EXP 	New trial (rep=0, index=0): None
+131.0212 	DATA 	Keypress: space
+131.1403 	EXP 	tell_instr: autoDraw = False
+131.1403 	EXP 	instr_guide: autoDraw = True
+131.1403 	EXP 	instr_page1: autoDraw = True
+131.1403 	EXP 	instr_page2: autoDraw = True
+131.1403 	EXP 	instr_page3: autoDraw = True
+131.1403 	EXP 	instr_page4: autoDraw = True
+131.1403 	EXP 	instr_page5: autoDraw = True
+131.1403 	EXP 	instr_page6: autoDraw = True
+131.1403 	EXP 	instr_page7: autoDraw = True
+131.1403 	EXP 	instr_page8: autoDraw = True
+131.1403 	EXP 	instr_page9: autoDraw = True
+131.1403 	EXP 	instr_page10: autoDraw = True
+131.1403 	EXP 	instr_page11: autoDraw = True
+131.1403 	EXP 	instr_page12: autoDraw = True
+131.1403 	EXP 	instr_page13: autoDraw = True
+131.1403 	EXP 	instr_page14: autoDraw = True
+131.1403 	EXP 	instr_page15: autoDraw = True
+131.1403 	EXP 	instr_page16: autoDraw = True
+131.1403 	EXP 	instr_page17: autoDraw = True
+131.1403 	EXP 	instr_page18: autoDraw = True
+131.1403 	EXP 	instr_page19: autoDraw = True
+131.1403 	EXP 	instr_page20: autoDraw = True
+131.1403 	EXP 	instr_page21: autoDraw = True
+132.1643 	EXP 	New trial (rep=1, index=0): None
+132.1722 	DATA 	Keypress: right
+132.1817 	EXP 	instr_guide: autoDraw = False
+132.1817 	EXP 	instr_page1: autoDraw = False
+132.1817 	EXP 	instr_page2: autoDraw = False
+132.1817 	EXP 	instr_page3: autoDraw = False
+132.1817 	EXP 	instr_page4: autoDraw = False
+132.1817 	EXP 	instr_page5: autoDraw = False
+132.1817 	EXP 	instr_page6: autoDraw = False
+132.1817 	EXP 	instr_page7: autoDraw = False
+132.1817 	EXP 	instr_page8: autoDraw = False
+132.1817 	EXP 	instr_page9: autoDraw = False
+132.1817 	EXP 	instr_page10: autoDraw = False
+132.1817 	EXP 	instr_page11: autoDraw = False
+132.1817 	EXP 	instr_page12: autoDraw = False
+132.1817 	EXP 	instr_page13: autoDraw = False
+132.1817 	EXP 	instr_page14: autoDraw = False
+132.1817 	EXP 	instr_page15: autoDraw = False
+132.1817 	EXP 	instr_page16: autoDraw = False
+132.1817 	EXP 	instr_page17: autoDraw = False
+132.1817 	EXP 	instr_page18: autoDraw = False
+132.1817 	EXP 	instr_page19: autoDraw = False
+132.1817 	EXP 	instr_page20: autoDraw = False
+132.1817 	EXP 	instr_page21: autoDraw = False
+132.1817 	EXP 	instr_guide: autoDraw = True
+132.1817 	EXP 	instr_page1: autoDraw = True
+132.1817 	EXP 	instr_page2: autoDraw = True
+132.1817 	EXP 	instr_page3: autoDraw = True
+132.1817 	EXP 	instr_page4: autoDraw = True
+132.1817 	EXP 	instr_page5: autoDraw = True
+132.1817 	EXP 	instr_page6: autoDraw = True
+132.1817 	EXP 	instr_page7: autoDraw = True
+132.1817 	EXP 	instr_page8: autoDraw = True
+132.1817 	EXP 	instr_page9: autoDraw = True
+132.1817 	EXP 	instr_page10: autoDraw = True
+132.1817 	EXP 	instr_page11: autoDraw = True
+132.1817 	EXP 	instr_page12: autoDraw = True
+132.1817 	EXP 	instr_page13: autoDraw = True
+132.1817 	EXP 	instr_page14: autoDraw = True
+132.1817 	EXP 	instr_page15: autoDraw = True
+132.1817 	EXP 	instr_page16: autoDraw = True
+132.1817 	EXP 	instr_page17: autoDraw = True
+132.1817 	EXP 	instr_page18: autoDraw = True
+132.1817 	EXP 	instr_page19: autoDraw = True
+132.1817 	EXP 	instr_page20: autoDraw = True
+132.1817 	EXP 	instr_page21: autoDraw = True
+132.3459 	EXP 	New trial (rep=2, index=0): None
+132.3542 	DATA 	Keypress: right
+132.3638 	EXP 	instr_guide: autoDraw = False
+132.3638 	EXP 	instr_page1: autoDraw = False
+132.3638 	EXP 	instr_page2: autoDraw = False
+132.3638 	EXP 	instr_page3: autoDraw = False
+132.3638 	EXP 	instr_page4: autoDraw = False
+132.3638 	EXP 	instr_page5: autoDraw = False
+132.3638 	EXP 	instr_page6: autoDraw = False
+132.3638 	EXP 	instr_page7: autoDraw = False
+132.3638 	EXP 	instr_page8: autoDraw = False
+132.3638 	EXP 	instr_page9: autoDraw = False
+132.3638 	EXP 	instr_page10: autoDraw = False
+132.3638 	EXP 	instr_page11: autoDraw = False
+132.3638 	EXP 	instr_page12: autoDraw = False
+132.3638 	EXP 	instr_page13: autoDraw = False
+132.3638 	EXP 	instr_page14: autoDraw = False
+132.3638 	EXP 	instr_page15: autoDraw = False
+132.3638 	EXP 	instr_page16: autoDraw = False
+132.3638 	EXP 	instr_page17: autoDraw = False
+132.3638 	EXP 	instr_page18: autoDraw = False
+132.3638 	EXP 	instr_page19: autoDraw = False
+132.3638 	EXP 	instr_page20: autoDraw = False
+132.3638 	EXP 	instr_page21: autoDraw = False
+132.3638 	EXP 	instr_guide: autoDraw = True
+132.3638 	EXP 	instr_page1: autoDraw = True
+132.3638 	EXP 	instr_page2: autoDraw = True
+132.3638 	EXP 	instr_page3: autoDraw = True
+132.3638 	EXP 	instr_page4: autoDraw = True
+132.3638 	EXP 	instr_page5: autoDraw = True
+132.3638 	EXP 	instr_page6: autoDraw = True
+132.3638 	EXP 	instr_page7: autoDraw = True
+132.3638 	EXP 	instr_page8: autoDraw = True
+132.3638 	EXP 	instr_page9: autoDraw = True
+132.3638 	EXP 	instr_page10: autoDraw = True
+132.3638 	EXP 	instr_page11: autoDraw = True
+132.3638 	EXP 	instr_page12: autoDraw = True
+132.3638 	EXP 	instr_page13: autoDraw = True
+132.3638 	EXP 	instr_page14: autoDraw = True
+132.3638 	EXP 	instr_page15: autoDraw = True
+132.3638 	EXP 	instr_page16: autoDraw = True
+132.3638 	EXP 	instr_page17: autoDraw = True
+132.3638 	EXP 	instr_page18: autoDraw = True
+132.3638 	EXP 	instr_page19: autoDraw = True
+132.3638 	EXP 	instr_page20: autoDraw = True
+132.3638 	EXP 	instr_page21: autoDraw = True
+132.5116 	EXP 	New trial (rep=3, index=0): None
+132.5199 	DATA 	Keypress: right
+132.5295 	EXP 	instr_guide: autoDraw = False
+132.5295 	EXP 	instr_page1: autoDraw = False
+132.5295 	EXP 	instr_page2: autoDraw = False
+132.5295 	EXP 	instr_page3: autoDraw = False
+132.5295 	EXP 	instr_page4: autoDraw = False
+132.5295 	EXP 	instr_page5: autoDraw = False
+132.5295 	EXP 	instr_page6: autoDraw = False
+132.5295 	EXP 	instr_page7: autoDraw = False
+132.5295 	EXP 	instr_page8: autoDraw = False
+132.5295 	EXP 	instr_page9: autoDraw = False
+132.5295 	EXP 	instr_page10: autoDraw = False
+132.5295 	EXP 	instr_page11: autoDraw = False
+132.5295 	EXP 	instr_page12: autoDraw = False
+132.5295 	EXP 	instr_page13: autoDraw = False
+132.5295 	EXP 	instr_page14: autoDraw = False
+132.5295 	EXP 	instr_page15: autoDraw = False
+132.5295 	EXP 	instr_page16: autoDraw = False
+132.5295 	EXP 	instr_page17: autoDraw = False
+132.5295 	EXP 	instr_page18: autoDraw = False
+132.5295 	EXP 	instr_page19: autoDraw = False
+132.5295 	EXP 	instr_page20: autoDraw = False
+132.5295 	EXP 	instr_page21: autoDraw = False
+132.5295 	EXP 	instr_guide: autoDraw = True
+132.5295 	EXP 	instr_page1: autoDraw = True
+132.5295 	EXP 	instr_page2: autoDraw = True
+132.5295 	EXP 	instr_page3: autoDraw = True
+132.5295 	EXP 	instr_page4: autoDraw = True
+132.5295 	EXP 	instr_page5: autoDraw = True
+132.5295 	EXP 	instr_page6: autoDraw = True
+132.5295 	EXP 	instr_page7: autoDraw = True
+132.5295 	EXP 	instr_page8: autoDraw = True
+132.5295 	EXP 	instr_page9: autoDraw = True
+132.5295 	EXP 	instr_page10: autoDraw = True
+132.5295 	EXP 	instr_page11: autoDraw = True
+132.5295 	EXP 	instr_page12: autoDraw = True
+132.5295 	EXP 	instr_page13: autoDraw = True
+132.5295 	EXP 	instr_page14: autoDraw = True
+132.5295 	EXP 	instr_page15: autoDraw = True
+132.5295 	EXP 	instr_page16: autoDraw = True
+132.5295 	EXP 	instr_page17: autoDraw = True
+132.5295 	EXP 	instr_page18: autoDraw = True
+132.5295 	EXP 	instr_page19: autoDraw = True
+132.5295 	EXP 	instr_page20: autoDraw = True
+132.5295 	EXP 	instr_page21: autoDraw = True
+132.6597 	DATA 	Keypress: right
+132.6788 	EXP 	New trial (rep=4, index=0): None
+132.6970 	EXP 	instr_guide: autoDraw = False
+132.6970 	EXP 	instr_page1: autoDraw = False
+132.6970 	EXP 	instr_page2: autoDraw = False
+132.6970 	EXP 	instr_page3: autoDraw = False
+132.6970 	EXP 	instr_page4: autoDraw = False
+132.6970 	EXP 	instr_page5: autoDraw = False
+132.6970 	EXP 	instr_page6: autoDraw = False
+132.6970 	EXP 	instr_page7: autoDraw = False
+132.6970 	EXP 	instr_page8: autoDraw = False
+132.6970 	EXP 	instr_page9: autoDraw = False
+132.6970 	EXP 	instr_page10: autoDraw = False
+132.6970 	EXP 	instr_page11: autoDraw = False
+132.6970 	EXP 	instr_page12: autoDraw = False
+132.6970 	EXP 	instr_page13: autoDraw = False
+132.6970 	EXP 	instr_page14: autoDraw = False
+132.6970 	EXP 	instr_page15: autoDraw = False
+132.6970 	EXP 	instr_page16: autoDraw = False
+132.6970 	EXP 	instr_page17: autoDraw = False
+132.6970 	EXP 	instr_page18: autoDraw = False
+132.6970 	EXP 	instr_page19: autoDraw = False
+132.6970 	EXP 	instr_page20: autoDraw = False
+132.6970 	EXP 	instr_page21: autoDraw = False
+132.6970 	EXP 	instr_guide: autoDraw = True
+132.6970 	EXP 	instr_page1: autoDraw = True
+132.6970 	EXP 	instr_page2: autoDraw = True
+132.6970 	EXP 	instr_page3: autoDraw = True
+132.6970 	EXP 	instr_page4: autoDraw = True
+132.6970 	EXP 	instr_page5: autoDraw = True
+132.6970 	EXP 	instr_page6: autoDraw = True
+132.6970 	EXP 	instr_page7: autoDraw = True
+132.6970 	EXP 	instr_page8: autoDraw = True
+132.6970 	EXP 	instr_page9: autoDraw = True
+132.6970 	EXP 	instr_page10: autoDraw = True
+132.6970 	EXP 	instr_page11: autoDraw = True
+132.6970 	EXP 	instr_page12: autoDraw = True
+132.6970 	EXP 	instr_page13: autoDraw = True
+132.6970 	EXP 	instr_page14: autoDraw = True
+132.6970 	EXP 	instr_page15: autoDraw = True
+132.6970 	EXP 	instr_page16: autoDraw = True
+132.6970 	EXP 	instr_page17: autoDraw = True
+132.6970 	EXP 	instr_page18: autoDraw = True
+132.6970 	EXP 	instr_page19: autoDraw = True
+132.6970 	EXP 	instr_page20: autoDraw = True
+132.6970 	EXP 	instr_page21: autoDraw = True
+132.8292 	EXP 	New trial (rep=5, index=0): None
+132.8371 	DATA 	Keypress: right
+132.8463 	EXP 	instr_guide: autoDraw = False
+132.8463 	EXP 	instr_page1: autoDraw = False
+132.8463 	EXP 	instr_page2: autoDraw = False
+132.8463 	EXP 	instr_page3: autoDraw = False
+132.8463 	EXP 	instr_page4: autoDraw = False
+132.8463 	EXP 	instr_page5: autoDraw = False
+132.8463 	EXP 	instr_page6: autoDraw = False
+132.8463 	EXP 	instr_page7: autoDraw = False
+132.8463 	EXP 	instr_page8: autoDraw = False
+132.8463 	EXP 	instr_page9: autoDraw = False
+132.8463 	EXP 	instr_page10: autoDraw = False
+132.8463 	EXP 	instr_page11: autoDraw = False
+132.8463 	EXP 	instr_page12: autoDraw = False
+132.8463 	EXP 	instr_page13: autoDraw = False
+132.8463 	EXP 	instr_page14: autoDraw = False
+132.8463 	EXP 	instr_page15: autoDraw = False
+132.8463 	EXP 	instr_page16: autoDraw = False
+132.8463 	EXP 	instr_page17: autoDraw = False
+132.8463 	EXP 	instr_page18: autoDraw = False
+132.8463 	EXP 	instr_page19: autoDraw = False
+132.8463 	EXP 	instr_page20: autoDraw = False
+132.8463 	EXP 	instr_page21: autoDraw = False
+132.8463 	EXP 	instr_guide: autoDraw = True
+132.8463 	EXP 	instr_page1: autoDraw = True
+132.8463 	EXP 	instr_page2: autoDraw = True
+132.8463 	EXP 	instr_page3: autoDraw = True
+132.8463 	EXP 	instr_page4: autoDraw = True
+132.8463 	EXP 	instr_page5: autoDraw = True
+132.8463 	EXP 	instr_page6: autoDraw = True
+132.8463 	EXP 	instr_page7: autoDraw = True
+132.8463 	EXP 	instr_page8: autoDraw = True
+132.8463 	EXP 	instr_page9: autoDraw = True
+132.8463 	EXP 	instr_page10: autoDraw = True
+132.8463 	EXP 	instr_page11: autoDraw = True
+132.8463 	EXP 	instr_page12: autoDraw = True
+132.8463 	EXP 	instr_page13: autoDraw = True
+132.8463 	EXP 	instr_page14: autoDraw = True
+132.8463 	EXP 	instr_page15: autoDraw = True
+132.8463 	EXP 	instr_page16: autoDraw = True
+132.8463 	EXP 	instr_page17: autoDraw = True
+132.8463 	EXP 	instr_page18: autoDraw = True
+132.8463 	EXP 	instr_page19: autoDraw = True
+132.8463 	EXP 	instr_page20: autoDraw = True
+132.8463 	EXP 	instr_page21: autoDraw = True
+133.0008 	DATA 	Keypress: right
+133.0195 	EXP 	New trial (rep=6, index=0): None
+133.0388 	EXP 	instr_guide: autoDraw = False
+133.0388 	EXP 	instr_page1: autoDraw = False
+133.0388 	EXP 	instr_page2: autoDraw = False
+133.0388 	EXP 	instr_page3: autoDraw = False
+133.0388 	EXP 	instr_page4: autoDraw = False
+133.0388 	EXP 	instr_page5: autoDraw = False
+133.0388 	EXP 	instr_page6: autoDraw = False
+133.0388 	EXP 	instr_page7: autoDraw = False
+133.0388 	EXP 	instr_page8: autoDraw = False
+133.0388 	EXP 	instr_page9: autoDraw = False
+133.0388 	EXP 	instr_page10: autoDraw = False
+133.0388 	EXP 	instr_page11: autoDraw = False
+133.0388 	EXP 	instr_page12: autoDraw = False
+133.0388 	EXP 	instr_page13: autoDraw = False
+133.0388 	EXP 	instr_page14: autoDraw = False
+133.0388 	EXP 	instr_page15: autoDraw = False
+133.0388 	EXP 	instr_page16: autoDraw = False
+133.0388 	EXP 	instr_page17: autoDraw = False
+133.0388 	EXP 	instr_page18: autoDraw = False
+133.0388 	EXP 	instr_page19: autoDraw = False
+133.0388 	EXP 	instr_page20: autoDraw = False
+133.0388 	EXP 	instr_page21: autoDraw = False
+133.0388 	EXP 	instr_guide: autoDraw = True
+133.0388 	EXP 	instr_page1: autoDraw = True
+133.0388 	EXP 	instr_page2: autoDraw = True
+133.0388 	EXP 	instr_page3: autoDraw = True
+133.0388 	EXP 	instr_page4: autoDraw = True
+133.0388 	EXP 	instr_page5: autoDraw = True
+133.0388 	EXP 	instr_page6: autoDraw = True
+133.0388 	EXP 	instr_page7: autoDraw = True
+133.0388 	EXP 	instr_page8: autoDraw = True
+133.0388 	EXP 	instr_page9: autoDraw = True
+133.0388 	EXP 	instr_page10: autoDraw = True
+133.0388 	EXP 	instr_page11: autoDraw = True
+133.0388 	EXP 	instr_page12: autoDraw = True
+133.0388 	EXP 	instr_page13: autoDraw = True
+133.0388 	EXP 	instr_page14: autoDraw = True
+133.0388 	EXP 	instr_page15: autoDraw = True
+133.0388 	EXP 	instr_page16: autoDraw = True
+133.0388 	EXP 	instr_page17: autoDraw = True
+133.0388 	EXP 	instr_page18: autoDraw = True
+133.0388 	EXP 	instr_page19: autoDraw = True
+133.0388 	EXP 	instr_page20: autoDraw = True
+133.0388 	EXP 	instr_page21: autoDraw = True
+133.1452 	EXP 	New trial (rep=7, index=0): None
+133.1532 	DATA 	Keypress: right
+133.1622 	EXP 	instr_guide: autoDraw = False
+133.1622 	EXP 	instr_page1: autoDraw = False
+133.1622 	EXP 	instr_page2: autoDraw = False
+133.1622 	EXP 	instr_page3: autoDraw = False
+133.1622 	EXP 	instr_page4: autoDraw = False
+133.1622 	EXP 	instr_page5: autoDraw = False
+133.1622 	EXP 	instr_page6: autoDraw = False
+133.1622 	EXP 	instr_page7: autoDraw = False
+133.1622 	EXP 	instr_page8: autoDraw = False
+133.1622 	EXP 	instr_page9: autoDraw = False
+133.1622 	EXP 	instr_page10: autoDraw = False
+133.1622 	EXP 	instr_page11: autoDraw = False
+133.1622 	EXP 	instr_page12: autoDraw = False
+133.1622 	EXP 	instr_page13: autoDraw = False
+133.1622 	EXP 	instr_page14: autoDraw = False
+133.1622 	EXP 	instr_page15: autoDraw = False
+133.1622 	EXP 	instr_page16: autoDraw = False
+133.1622 	EXP 	instr_page17: autoDraw = False
+133.1622 	EXP 	instr_page18: autoDraw = False
+133.1622 	EXP 	instr_page19: autoDraw = False
+133.1622 	EXP 	instr_page20: autoDraw = False
+133.1622 	EXP 	instr_page21: autoDraw = False
+133.1622 	EXP 	instr_guide: autoDraw = True
+133.1622 	EXP 	instr_page1: autoDraw = True
+133.1622 	EXP 	instr_page2: autoDraw = True
+133.1622 	EXP 	instr_page3: autoDraw = True
+133.1622 	EXP 	instr_page4: autoDraw = True
+133.1622 	EXP 	instr_page5: autoDraw = True
+133.1622 	EXP 	instr_page6: autoDraw = True
+133.1622 	EXP 	instr_page7: autoDraw = True
+133.1622 	EXP 	instr_page8: autoDraw = True
+133.1622 	EXP 	instr_page9: autoDraw = True
+133.1622 	EXP 	instr_page10: autoDraw = True
+133.1622 	EXP 	instr_page11: autoDraw = True
+133.1622 	EXP 	instr_page12: autoDraw = True
+133.1622 	EXP 	instr_page13: autoDraw = True
+133.1622 	EXP 	instr_page14: autoDraw = True
+133.1622 	EXP 	instr_page15: autoDraw = True
+133.1622 	EXP 	instr_page16: autoDraw = True
+133.1622 	EXP 	instr_page17: autoDraw = True
+133.1622 	EXP 	instr_page18: autoDraw = True
+133.1622 	EXP 	instr_page19: autoDraw = True
+133.1622 	EXP 	instr_page20: autoDraw = True
+133.1622 	EXP 	instr_page21: autoDraw = True
+133.3118 	EXP 	New trial (rep=8, index=0): None
+133.3196 	DATA 	Keypress: right
+133.3285 	EXP 	instr_guide: autoDraw = False
+133.3285 	EXP 	instr_page1: autoDraw = False
+133.3285 	EXP 	instr_page2: autoDraw = False
+133.3285 	EXP 	instr_page3: autoDraw = False
+133.3285 	EXP 	instr_page4: autoDraw = False
+133.3285 	EXP 	instr_page5: autoDraw = False
+133.3285 	EXP 	instr_page6: autoDraw = False
+133.3285 	EXP 	instr_page7: autoDraw = False
+133.3285 	EXP 	instr_page8: autoDraw = False
+133.3285 	EXP 	instr_page9: autoDraw = False
+133.3285 	EXP 	instr_page10: autoDraw = False
+133.3285 	EXP 	instr_page11: autoDraw = False
+133.3285 	EXP 	instr_page12: autoDraw = False
+133.3285 	EXP 	instr_page13: autoDraw = False
+133.3285 	EXP 	instr_page14: autoDraw = False
+133.3285 	EXP 	instr_page15: autoDraw = False
+133.3285 	EXP 	instr_page16: autoDraw = False
+133.3285 	EXP 	instr_page17: autoDraw = False
+133.3285 	EXP 	instr_page18: autoDraw = False
+133.3285 	EXP 	instr_page19: autoDraw = False
+133.3285 	EXP 	instr_page20: autoDraw = False
+133.3285 	EXP 	instr_page21: autoDraw = False
+133.3285 	EXP 	instr_guide: autoDraw = True
+133.3285 	EXP 	instr_page1: autoDraw = True
+133.3285 	EXP 	instr_page2: autoDraw = True
+133.3285 	EXP 	instr_page3: autoDraw = True
+133.3285 	EXP 	instr_page4: autoDraw = True
+133.3285 	EXP 	instr_page5: autoDraw = True
+133.3285 	EXP 	instr_page6: autoDraw = True
+133.3285 	EXP 	instr_page7: autoDraw = True
+133.3285 	EXP 	instr_page8: autoDraw = True
+133.3285 	EXP 	instr_page9: autoDraw = True
+133.3285 	EXP 	instr_page10: autoDraw = True
+133.3285 	EXP 	instr_page11: autoDraw = True
+133.3285 	EXP 	instr_page12: autoDraw = True
+133.3285 	EXP 	instr_page13: autoDraw = True
+133.3285 	EXP 	instr_page14: autoDraw = True
+133.3285 	EXP 	instr_page15: autoDraw = True
+133.3285 	EXP 	instr_page16: autoDraw = True
+133.3285 	EXP 	instr_page17: autoDraw = True
+133.3285 	EXP 	instr_page18: autoDraw = True
+133.3285 	EXP 	instr_page19: autoDraw = True
+133.3285 	EXP 	instr_page20: autoDraw = True
+133.3285 	EXP 	instr_page21: autoDraw = True
+133.4424 	DATA 	Keypress: right
+133.4618 	EXP 	New trial (rep=9, index=0): None
+133.4787 	EXP 	instr_guide: autoDraw = False
+133.4787 	EXP 	instr_page1: autoDraw = False
+133.4787 	EXP 	instr_page2: autoDraw = False
+133.4787 	EXP 	instr_page3: autoDraw = False
+133.4787 	EXP 	instr_page4: autoDraw = False
+133.4787 	EXP 	instr_page5: autoDraw = False
+133.4787 	EXP 	instr_page6: autoDraw = False
+133.4787 	EXP 	instr_page7: autoDraw = False
+133.4787 	EXP 	instr_page8: autoDraw = False
+133.4787 	EXP 	instr_page9: autoDraw = False
+133.4787 	EXP 	instr_page10: autoDraw = False
+133.4787 	EXP 	instr_page11: autoDraw = False
+133.4787 	EXP 	instr_page12: autoDraw = False
+133.4787 	EXP 	instr_page13: autoDraw = False
+133.4787 	EXP 	instr_page14: autoDraw = False
+133.4787 	EXP 	instr_page15: autoDraw = False
+133.4787 	EXP 	instr_page16: autoDraw = False
+133.4787 	EXP 	instr_page17: autoDraw = False
+133.4787 	EXP 	instr_page18: autoDraw = False
+133.4787 	EXP 	instr_page19: autoDraw = False
+133.4787 	EXP 	instr_page20: autoDraw = False
+133.4787 	EXP 	instr_page21: autoDraw = False
+133.4787 	EXP 	instr_guide: autoDraw = True
+133.4787 	EXP 	instr_page1: autoDraw = True
+133.4787 	EXP 	instr_page2: autoDraw = True
+133.4787 	EXP 	instr_page3: autoDraw = True
+133.4787 	EXP 	instr_page4: autoDraw = True
+133.4787 	EXP 	instr_page5: autoDraw = True
+133.4787 	EXP 	instr_page6: autoDraw = True
+133.4787 	EXP 	instr_page7: autoDraw = True
+133.4787 	EXP 	instr_page8: autoDraw = True
+133.4787 	EXP 	instr_page9: autoDraw = True
+133.4787 	EXP 	instr_page10: autoDraw = True
+133.4787 	EXP 	instr_page11: autoDraw = True
+133.4787 	EXP 	instr_page12: autoDraw = True
+133.4787 	EXP 	instr_page13: autoDraw = True
+133.4787 	EXP 	instr_page14: autoDraw = True
+133.4787 	EXP 	instr_page15: autoDraw = True
+133.4787 	EXP 	instr_page16: autoDraw = True
+133.4787 	EXP 	instr_page17: autoDraw = True
+133.4787 	EXP 	instr_page18: autoDraw = True
+133.4787 	EXP 	instr_page19: autoDraw = True
+133.4787 	EXP 	instr_page20: autoDraw = True
+133.4787 	EXP 	instr_page21: autoDraw = True
+133.5626 	EXP 	New trial (rep=10, index=0): None
+133.5708 	DATA 	Keypress: right
+133.5814 	EXP 	instr_guide: autoDraw = False
+133.5814 	EXP 	instr_page1: autoDraw = False
+133.5814 	EXP 	instr_page2: autoDraw = False
+133.5814 	EXP 	instr_page3: autoDraw = False
+133.5814 	EXP 	instr_page4: autoDraw = False
+133.5814 	EXP 	instr_page5: autoDraw = False
+133.5814 	EXP 	instr_page6: autoDraw = False
+133.5814 	EXP 	instr_page7: autoDraw = False
+133.5814 	EXP 	instr_page8: autoDraw = False
+133.5814 	EXP 	instr_page9: autoDraw = False
+133.5814 	EXP 	instr_page10: autoDraw = False
+133.5814 	EXP 	instr_page11: autoDraw = False
+133.5814 	EXP 	instr_page12: autoDraw = False
+133.5814 	EXP 	instr_page13: autoDraw = False
+133.5814 	EXP 	instr_page14: autoDraw = False
+133.5814 	EXP 	instr_page15: autoDraw = False
+133.5814 	EXP 	instr_page16: autoDraw = False
+133.5814 	EXP 	instr_page17: autoDraw = False
+133.5814 	EXP 	instr_page18: autoDraw = False
+133.5814 	EXP 	instr_page19: autoDraw = False
+133.5814 	EXP 	instr_page20: autoDraw = False
+133.5814 	EXP 	instr_page21: autoDraw = False
+133.5814 	EXP 	instr_guide: autoDraw = True
+133.5814 	EXP 	instr_page1: autoDraw = True
+133.5814 	EXP 	instr_page2: autoDraw = True
+133.5814 	EXP 	instr_page3: autoDraw = True
+133.5814 	EXP 	instr_page4: autoDraw = True
+133.5814 	EXP 	instr_page5: autoDraw = True
+133.5814 	EXP 	instr_page6: autoDraw = True
+133.5814 	EXP 	instr_page7: autoDraw = True
+133.5814 	EXP 	instr_page8: autoDraw = True
+133.5814 	EXP 	instr_page9: autoDraw = True
+133.5814 	EXP 	instr_page10: autoDraw = True
+133.5814 	EXP 	instr_page11: autoDraw = True
+133.5814 	EXP 	instr_page12: autoDraw = True
+133.5814 	EXP 	instr_page13: autoDraw = True
+133.5814 	EXP 	instr_page14: autoDraw = True
+133.5814 	EXP 	instr_page15: autoDraw = True
+133.5814 	EXP 	instr_page16: autoDraw = True
+133.5814 	EXP 	instr_page17: autoDraw = True
+133.5814 	EXP 	instr_page18: autoDraw = True
+133.5814 	EXP 	instr_page19: autoDraw = True
+133.5814 	EXP 	instr_page20: autoDraw = True
+133.5814 	EXP 	instr_page21: autoDraw = True
+133.7459 	EXP 	New trial (rep=11, index=0): None
+133.7536 	DATA 	Keypress: right
+133.7628 	EXP 	instr_guide: autoDraw = False
+133.7628 	EXP 	instr_page1: autoDraw = False
+133.7628 	EXP 	instr_page2: autoDraw = False
+133.7628 	EXP 	instr_page3: autoDraw = False
+133.7628 	EXP 	instr_page4: autoDraw = False
+133.7628 	EXP 	instr_page5: autoDraw = False
+133.7628 	EXP 	instr_page6: autoDraw = False
+133.7628 	EXP 	instr_page7: autoDraw = False
+133.7628 	EXP 	instr_page8: autoDraw = False
+133.7628 	EXP 	instr_page9: autoDraw = False
+133.7628 	EXP 	instr_page10: autoDraw = False
+133.7628 	EXP 	instr_page11: autoDraw = False
+133.7628 	EXP 	instr_page12: autoDraw = False
+133.7628 	EXP 	instr_page13: autoDraw = False
+133.7628 	EXP 	instr_page14: autoDraw = False
+133.7628 	EXP 	instr_page15: autoDraw = False
+133.7628 	EXP 	instr_page16: autoDraw = False
+133.7628 	EXP 	instr_page17: autoDraw = False
+133.7628 	EXP 	instr_page18: autoDraw = False
+133.7628 	EXP 	instr_page19: autoDraw = False
+133.7628 	EXP 	instr_page20: autoDraw = False
+133.7628 	EXP 	instr_page21: autoDraw = False
+133.7628 	EXP 	instr_guide: autoDraw = True
+133.7628 	EXP 	instr_page1: autoDraw = True
+133.7628 	EXP 	instr_page2: autoDraw = True
+133.7628 	EXP 	instr_page3: autoDraw = True
+133.7628 	EXP 	instr_page4: autoDraw = True
+133.7628 	EXP 	instr_page5: autoDraw = True
+133.7628 	EXP 	instr_page6: autoDraw = True
+133.7628 	EXP 	instr_page7: autoDraw = True
+133.7628 	EXP 	instr_page8: autoDraw = True
+133.7628 	EXP 	instr_page9: autoDraw = True
+133.7628 	EXP 	instr_page10: autoDraw = True
+133.7628 	EXP 	instr_page11: autoDraw = True
+133.7628 	EXP 	instr_page12: autoDraw = True
+133.7628 	EXP 	instr_page13: autoDraw = True
+133.7628 	EXP 	instr_page14: autoDraw = True
+133.7628 	EXP 	instr_page15: autoDraw = True
+133.7628 	EXP 	instr_page16: autoDraw = True
+133.7628 	EXP 	instr_page17: autoDraw = True
+133.7628 	EXP 	instr_page18: autoDraw = True
+133.7628 	EXP 	instr_page19: autoDraw = True
+133.7628 	EXP 	instr_page20: autoDraw = True
+133.7628 	EXP 	instr_page21: autoDraw = True
+133.8959 	EXP 	New trial (rep=12, index=0): None
+133.9034 	DATA 	Keypress: right
+133.9127 	EXP 	instr_guide: autoDraw = False
+133.9127 	EXP 	instr_page1: autoDraw = False
+133.9127 	EXP 	instr_page2: autoDraw = False
+133.9127 	EXP 	instr_page3: autoDraw = False
+133.9127 	EXP 	instr_page4: autoDraw = False
+133.9127 	EXP 	instr_page5: autoDraw = False
+133.9127 	EXP 	instr_page6: autoDraw = False
+133.9127 	EXP 	instr_page7: autoDraw = False
+133.9127 	EXP 	instr_page8: autoDraw = False
+133.9127 	EXP 	instr_page9: autoDraw = False
+133.9127 	EXP 	instr_page10: autoDraw = False
+133.9127 	EXP 	instr_page11: autoDraw = False
+133.9127 	EXP 	instr_page12: autoDraw = False
+133.9127 	EXP 	instr_page13: autoDraw = False
+133.9127 	EXP 	instr_page14: autoDraw = False
+133.9127 	EXP 	instr_page15: autoDraw = False
+133.9127 	EXP 	instr_page16: autoDraw = False
+133.9127 	EXP 	instr_page17: autoDraw = False
+133.9127 	EXP 	instr_page18: autoDraw = False
+133.9127 	EXP 	instr_page19: autoDraw = False
+133.9127 	EXP 	instr_page20: autoDraw = False
+133.9127 	EXP 	instr_page21: autoDraw = False
+133.9127 	EXP 	instr_guide: autoDraw = True
+133.9127 	EXP 	instr_page1: autoDraw = True
+133.9127 	EXP 	instr_page2: autoDraw = True
+133.9127 	EXP 	instr_page3: autoDraw = True
+133.9127 	EXP 	instr_page4: autoDraw = True
+133.9127 	EXP 	instr_page5: autoDraw = True
+133.9127 	EXP 	instr_page6: autoDraw = True
+133.9127 	EXP 	instr_page7: autoDraw = True
+133.9127 	EXP 	instr_page8: autoDraw = True
+133.9127 	EXP 	instr_page9: autoDraw = True
+133.9127 	EXP 	instr_page10: autoDraw = True
+133.9127 	EXP 	instr_page11: autoDraw = True
+133.9127 	EXP 	instr_page12: autoDraw = True
+133.9127 	EXP 	instr_page13: autoDraw = True
+133.9127 	EXP 	instr_page14: autoDraw = True
+133.9127 	EXP 	instr_page15: autoDraw = True
+133.9127 	EXP 	instr_page16: autoDraw = True
+133.9127 	EXP 	instr_page17: autoDraw = True
+133.9127 	EXP 	instr_page18: autoDraw = True
+133.9127 	EXP 	instr_page19: autoDraw = True
+133.9127 	EXP 	instr_page20: autoDraw = True
+133.9127 	EXP 	instr_page21: autoDraw = True
+134.0135 	EXP 	New trial (rep=13, index=0): None
+134.0213 	DATA 	Keypress: right
+134.0306 	EXP 	instr_guide: autoDraw = False
+134.0306 	EXP 	instr_page1: autoDraw = False
+134.0306 	EXP 	instr_page2: autoDraw = False
+134.0306 	EXP 	instr_page3: autoDraw = False
+134.0306 	EXP 	instr_page4: autoDraw = False
+134.0306 	EXP 	instr_page5: autoDraw = False
+134.0306 	EXP 	instr_page6: autoDraw = False
+134.0306 	EXP 	instr_page7: autoDraw = False
+134.0306 	EXP 	instr_page8: autoDraw = False
+134.0306 	EXP 	instr_page9: autoDraw = False
+134.0306 	EXP 	instr_page10: autoDraw = False
+134.0306 	EXP 	instr_page11: autoDraw = False
+134.0306 	EXP 	instr_page12: autoDraw = False
+134.0306 	EXP 	instr_page13: autoDraw = False
+134.0306 	EXP 	instr_page14: autoDraw = False
+134.0306 	EXP 	instr_page15: autoDraw = False
+134.0306 	EXP 	instr_page16: autoDraw = False
+134.0306 	EXP 	instr_page17: autoDraw = False
+134.0306 	EXP 	instr_page18: autoDraw = False
+134.0306 	EXP 	instr_page19: autoDraw = False
+134.0306 	EXP 	instr_page20: autoDraw = False
+134.0306 	EXP 	instr_page21: autoDraw = False
+134.0306 	EXP 	instr_guide: autoDraw = True
+134.0306 	EXP 	instr_page1: autoDraw = True
+134.0306 	EXP 	instr_page2: autoDraw = True
+134.0306 	EXP 	instr_page3: autoDraw = True
+134.0306 	EXP 	instr_page4: autoDraw = True
+134.0306 	EXP 	instr_page5: autoDraw = True
+134.0306 	EXP 	instr_page6: autoDraw = True
+134.0306 	EXP 	instr_page7: autoDraw = True
+134.0306 	EXP 	instr_page8: autoDraw = True
+134.0306 	EXP 	instr_page9: autoDraw = True
+134.0306 	EXP 	instr_page10: autoDraw = True
+134.0306 	EXP 	instr_page11: autoDraw = True
+134.0306 	EXP 	instr_page12: autoDraw = True
+134.0306 	EXP 	instr_page13: autoDraw = True
+134.0306 	EXP 	instr_page14: autoDraw = True
+134.0306 	EXP 	instr_page15: autoDraw = True
+134.0306 	EXP 	instr_page16: autoDraw = True
+134.0306 	EXP 	instr_page17: autoDraw = True
+134.0306 	EXP 	instr_page18: autoDraw = True
+134.0306 	EXP 	instr_page19: autoDraw = True
+134.0306 	EXP 	instr_page20: autoDraw = True
+134.0306 	EXP 	instr_page21: autoDraw = True
+134.1767 	DATA 	Keypress: right
+134.1962 	EXP 	New trial (rep=14, index=0): None
+134.4413 	DATA 	Keypress: right
+134.4507 	EXP 	instr_guide: autoDraw = False
+134.4507 	EXP 	instr_page1: autoDraw = False
+134.4507 	EXP 	instr_page2: autoDraw = False
+134.4507 	EXP 	instr_page3: autoDraw = False
+134.4507 	EXP 	instr_page4: autoDraw = False
+134.4507 	EXP 	instr_page5: autoDraw = False
+134.4507 	EXP 	instr_page6: autoDraw = False
+134.4507 	EXP 	instr_page7: autoDraw = False
+134.4507 	EXP 	instr_page8: autoDraw = False
+134.4507 	EXP 	instr_page9: autoDraw = False
+134.4507 	EXP 	instr_page10: autoDraw = False
+134.4507 	EXP 	instr_page11: autoDraw = False
+134.4507 	EXP 	instr_page12: autoDraw = False
+134.4507 	EXP 	instr_page13: autoDraw = False
+134.4507 	EXP 	instr_page14: autoDraw = False
+134.4507 	EXP 	instr_page15: autoDraw = False
+134.4507 	EXP 	instr_page16: autoDraw = False
+134.4507 	EXP 	instr_page17: autoDraw = False
+134.4507 	EXP 	instr_page18: autoDraw = False
+134.4507 	EXP 	instr_page19: autoDraw = False
+134.4507 	EXP 	instr_page20: autoDraw = False
+134.4507 	EXP 	instr_page21: autoDraw = False
+134.4507 	EXP 	instr_guide: autoDraw = True
+134.4507 	EXP 	instr_page1: autoDraw = True
+134.4507 	EXP 	instr_page2: autoDraw = True
+134.4507 	EXP 	instr_page3: autoDraw = True
+134.4507 	EXP 	instr_page4: autoDraw = True
+134.4507 	EXP 	instr_page5: autoDraw = True
+134.4507 	EXP 	instr_page6: autoDraw = True
+134.4507 	EXP 	instr_page7: autoDraw = True
+134.4507 	EXP 	instr_page8: autoDraw = True
+134.4507 	EXP 	instr_page9: autoDraw = True
+134.4507 	EXP 	instr_page10: autoDraw = True
+134.4507 	EXP 	instr_page11: autoDraw = True
+134.4507 	EXP 	instr_page12: autoDraw = True
+134.4507 	EXP 	instr_page13: autoDraw = True
+134.4507 	EXP 	instr_page14: autoDraw = True
+134.4507 	EXP 	instr_page15: autoDraw = True
+134.4507 	EXP 	instr_page16: autoDraw = True
+134.4507 	EXP 	instr_page17: autoDraw = True
+134.4507 	EXP 	instr_page18: autoDraw = True
+134.4507 	EXP 	instr_page19: autoDraw = True
+134.4507 	EXP 	instr_page20: autoDraw = True
+134.4507 	EXP 	instr_page21: autoDraw = True
+134.5044 	EXP 	New trial (rep=15, index=0): None
+134.5122 	DATA 	Keypress: right
+134.5219 	EXP 	instr_guide: autoDraw = False
+134.5219 	EXP 	instr_page1: autoDraw = False
+134.5219 	EXP 	instr_page2: autoDraw = False
+134.5219 	EXP 	instr_page3: autoDraw = False
+134.5219 	EXP 	instr_page4: autoDraw = False
+134.5219 	EXP 	instr_page5: autoDraw = False
+134.5219 	EXP 	instr_page6: autoDraw = False
+134.5219 	EXP 	instr_page7: autoDraw = False
+134.5219 	EXP 	instr_page8: autoDraw = False
+134.5219 	EXP 	instr_page9: autoDraw = False
+134.5219 	EXP 	instr_page10: autoDraw = False
+134.5219 	EXP 	instr_page11: autoDraw = False
+134.5219 	EXP 	instr_page12: autoDraw = False
+134.5219 	EXP 	instr_page13: autoDraw = False
+134.5219 	EXP 	instr_page14: autoDraw = False
+134.5219 	EXP 	instr_page15: autoDraw = False
+134.5219 	EXP 	instr_page16: autoDraw = False
+134.5219 	EXP 	instr_page17: autoDraw = False
+134.5219 	EXP 	instr_page18: autoDraw = False
+134.5219 	EXP 	instr_page19: autoDraw = False
+134.5219 	EXP 	instr_page20: autoDraw = False
+134.5219 	EXP 	instr_page21: autoDraw = False
+134.5219 	EXP 	instr_guide: autoDraw = True
+134.5219 	EXP 	instr_page1: autoDraw = True
+134.5219 	EXP 	instr_page2: autoDraw = True
+134.5219 	EXP 	instr_page3: autoDraw = True
+134.5219 	EXP 	instr_page4: autoDraw = True
+134.5219 	EXP 	instr_page5: autoDraw = True
+134.5219 	EXP 	instr_page6: autoDraw = True
+134.5219 	EXP 	instr_page7: autoDraw = True
+134.5219 	EXP 	instr_page8: autoDraw = True
+134.5219 	EXP 	instr_page9: autoDraw = True
+134.5219 	EXP 	instr_page10: autoDraw = True
+134.5219 	EXP 	instr_page11: autoDraw = True
+134.5219 	EXP 	instr_page12: autoDraw = True
+134.5219 	EXP 	instr_page13: autoDraw = True
+134.5219 	EXP 	instr_page14: autoDraw = True
+134.5219 	EXP 	instr_page15: autoDraw = True
+134.5219 	EXP 	instr_page16: autoDraw = True
+134.5219 	EXP 	instr_page17: autoDraw = True
+134.5219 	EXP 	instr_page18: autoDraw = True
+134.5219 	EXP 	instr_page19: autoDraw = True
+134.5219 	EXP 	instr_page20: autoDraw = True
+134.5219 	EXP 	instr_page21: autoDraw = True
+134.6600 	DATA 	Keypress: right
+134.6795 	EXP 	New trial (rep=16, index=0): None
+134.6962 	EXP 	instr_guide: autoDraw = False
+134.6962 	EXP 	instr_page1: autoDraw = False
+134.6962 	EXP 	instr_page2: autoDraw = False
+134.6962 	EXP 	instr_page3: autoDraw = False
+134.6962 	EXP 	instr_page4: autoDraw = False
+134.6962 	EXP 	instr_page5: autoDraw = False
+134.6962 	EXP 	instr_page6: autoDraw = False
+134.6962 	EXP 	instr_page7: autoDraw = False
+134.6962 	EXP 	instr_page8: autoDraw = False
+134.6962 	EXP 	instr_page9: autoDraw = False
+134.6962 	EXP 	instr_page10: autoDraw = False
+134.6962 	EXP 	instr_page11: autoDraw = False
+134.6962 	EXP 	instr_page12: autoDraw = False
+134.6962 	EXP 	instr_page13: autoDraw = False
+134.6962 	EXP 	instr_page14: autoDraw = False
+134.6962 	EXP 	instr_page15: autoDraw = False
+134.6962 	EXP 	instr_page16: autoDraw = False
+134.6962 	EXP 	instr_page17: autoDraw = False
+134.6962 	EXP 	instr_page18: autoDraw = False
+134.6962 	EXP 	instr_page19: autoDraw = False
+134.6962 	EXP 	instr_page20: autoDraw = False
+134.6962 	EXP 	instr_page21: autoDraw = False
+134.6962 	EXP 	instr_guide: autoDraw = True
+134.6962 	EXP 	instr_page1: autoDraw = True
+134.6962 	EXP 	instr_page2: autoDraw = True
+134.6962 	EXP 	instr_page3: autoDraw = True
+134.6962 	EXP 	instr_page4: autoDraw = True
+134.6962 	EXP 	instr_page5: autoDraw = True
+134.6962 	EXP 	instr_page6: autoDraw = True
+134.6962 	EXP 	instr_page7: autoDraw = True
+134.6962 	EXP 	instr_page8: autoDraw = True
+134.6962 	EXP 	instr_page9: autoDraw = True
+134.6962 	EXP 	instr_page10: autoDraw = True
+134.6962 	EXP 	instr_page11: autoDraw = True
+134.6962 	EXP 	instr_page12: autoDraw = True
+134.6962 	EXP 	instr_page13: autoDraw = True
+134.6962 	EXP 	instr_page14: autoDraw = True
+134.6962 	EXP 	instr_page15: autoDraw = True
+134.6962 	EXP 	instr_page16: autoDraw = True
+134.6962 	EXP 	instr_page17: autoDraw = True
+134.6962 	EXP 	instr_page18: autoDraw = True
+134.6962 	EXP 	instr_page19: autoDraw = True
+134.6962 	EXP 	instr_page20: autoDraw = True
+134.6962 	EXP 	instr_page21: autoDraw = True
+134.8130 	EXP 	New trial (rep=17, index=0): None
+134.8206 	DATA 	Keypress: right
+134.8295 	EXP 	instr_guide: autoDraw = False
+134.8295 	EXP 	instr_page1: autoDraw = False
+134.8295 	EXP 	instr_page2: autoDraw = False
+134.8295 	EXP 	instr_page3: autoDraw = False
+134.8295 	EXP 	instr_page4: autoDraw = False
+134.8295 	EXP 	instr_page5: autoDraw = False
+134.8295 	EXP 	instr_page6: autoDraw = False
+134.8295 	EXP 	instr_page7: autoDraw = False
+134.8295 	EXP 	instr_page8: autoDraw = False
+134.8295 	EXP 	instr_page9: autoDraw = False
+134.8295 	EXP 	instr_page10: autoDraw = False
+134.8295 	EXP 	instr_page11: autoDraw = False
+134.8295 	EXP 	instr_page12: autoDraw = False
+134.8295 	EXP 	instr_page13: autoDraw = False
+134.8295 	EXP 	instr_page14: autoDraw = False
+134.8295 	EXP 	instr_page15: autoDraw = False
+134.8295 	EXP 	instr_page16: autoDraw = False
+134.8295 	EXP 	instr_page17: autoDraw = False
+134.8295 	EXP 	instr_page18: autoDraw = False
+134.8295 	EXP 	instr_page19: autoDraw = False
+134.8295 	EXP 	instr_page20: autoDraw = False
+134.8295 	EXP 	instr_page21: autoDraw = False
+134.8295 	EXP 	instr_guide: autoDraw = True
+134.8295 	EXP 	instr_page1: autoDraw = True
+134.8295 	EXP 	instr_page2: autoDraw = True
+134.8295 	EXP 	instr_page3: autoDraw = True
+134.8295 	EXP 	instr_page4: autoDraw = True
+134.8295 	EXP 	instr_page5: autoDraw = True
+134.8295 	EXP 	instr_page6: autoDraw = True
+134.8295 	EXP 	instr_page7: autoDraw = True
+134.8295 	EXP 	instr_page8: autoDraw = True
+134.8295 	EXP 	instr_page9: autoDraw = True
+134.8295 	EXP 	instr_page10: autoDraw = True
+134.8295 	EXP 	instr_page11: autoDraw = True
+134.8295 	EXP 	instr_page12: autoDraw = True
+134.8295 	EXP 	instr_page13: autoDraw = True
+134.8295 	EXP 	instr_page14: autoDraw = True
+134.8295 	EXP 	instr_page15: autoDraw = True
+134.8295 	EXP 	instr_page16: autoDraw = True
+134.8295 	EXP 	instr_page17: autoDraw = True
+134.8295 	EXP 	instr_page18: autoDraw = True
+134.8295 	EXP 	instr_page19: autoDraw = True
+134.8295 	EXP 	instr_page20: autoDraw = True
+134.8295 	EXP 	instr_page21: autoDraw = True
+134.9796 	EXP 	New trial (rep=18, index=0): None
+134.9872 	DATA 	Keypress: right
+134.9966 	EXP 	instr_guide: autoDraw = False
+134.9966 	EXP 	instr_page1: autoDraw = False
+134.9966 	EXP 	instr_page2: autoDraw = False
+134.9966 	EXP 	instr_page3: autoDraw = False
+134.9966 	EXP 	instr_page4: autoDraw = False
+134.9966 	EXP 	instr_page5: autoDraw = False
+134.9966 	EXP 	instr_page6: autoDraw = False
+134.9966 	EXP 	instr_page7: autoDraw = False
+134.9966 	EXP 	instr_page8: autoDraw = False
+134.9966 	EXP 	instr_page9: autoDraw = False
+134.9966 	EXP 	instr_page10: autoDraw = False
+134.9966 	EXP 	instr_page11: autoDraw = False
+134.9966 	EXP 	instr_page12: autoDraw = False
+134.9966 	EXP 	instr_page13: autoDraw = False
+134.9966 	EXP 	instr_page14: autoDraw = False
+134.9966 	EXP 	instr_page15: autoDraw = False
+134.9966 	EXP 	instr_page16: autoDraw = False
+134.9966 	EXP 	instr_page17: autoDraw = False
+134.9966 	EXP 	instr_page18: autoDraw = False
+134.9966 	EXP 	instr_page19: autoDraw = False
+134.9966 	EXP 	instr_page20: autoDraw = False
+134.9966 	EXP 	instr_page21: autoDraw = False
+134.9966 	EXP 	instr_guide: autoDraw = True
+134.9966 	EXP 	instr_page1: autoDraw = True
+134.9966 	EXP 	instr_page2: autoDraw = True
+134.9966 	EXP 	instr_page3: autoDraw = True
+134.9966 	EXP 	instr_page4: autoDraw = True
+134.9966 	EXP 	instr_page5: autoDraw = True
+134.9966 	EXP 	instr_page6: autoDraw = True
+134.9966 	EXP 	instr_page7: autoDraw = True
+134.9966 	EXP 	instr_page8: autoDraw = True
+134.9966 	EXP 	instr_page9: autoDraw = True
+134.9966 	EXP 	instr_page10: autoDraw = True
+134.9966 	EXP 	instr_page11: autoDraw = True
+134.9966 	EXP 	instr_page12: autoDraw = True
+134.9966 	EXP 	instr_page13: autoDraw = True
+134.9966 	EXP 	instr_page14: autoDraw = True
+134.9966 	EXP 	instr_page15: autoDraw = True
+134.9966 	EXP 	instr_page16: autoDraw = True
+134.9966 	EXP 	instr_page17: autoDraw = True
+134.9966 	EXP 	instr_page18: autoDraw = True
+134.9966 	EXP 	instr_page19: autoDraw = True
+134.9966 	EXP 	instr_page20: autoDraw = True
+134.9966 	EXP 	instr_page21: autoDraw = True
+135.1139 	EXP 	New trial (rep=19, index=0): None
+135.1215 	DATA 	Keypress: right
+135.1309 	EXP 	instr_guide: autoDraw = False
+135.1309 	EXP 	instr_page1: autoDraw = False
+135.1309 	EXP 	instr_page2: autoDraw = False
+135.1309 	EXP 	instr_page3: autoDraw = False
+135.1309 	EXP 	instr_page4: autoDraw = False
+135.1309 	EXP 	instr_page5: autoDraw = False
+135.1309 	EXP 	instr_page6: autoDraw = False
+135.1309 	EXP 	instr_page7: autoDraw = False
+135.1309 	EXP 	instr_page8: autoDraw = False
+135.1309 	EXP 	instr_page9: autoDraw = False
+135.1309 	EXP 	instr_page10: autoDraw = False
+135.1309 	EXP 	instr_page11: autoDraw = False
+135.1309 	EXP 	instr_page12: autoDraw = False
+135.1309 	EXP 	instr_page13: autoDraw = False
+135.1309 	EXP 	instr_page14: autoDraw = False
+135.1309 	EXP 	instr_page15: autoDraw = False
+135.1309 	EXP 	instr_page16: autoDraw = False
+135.1309 	EXP 	instr_page17: autoDraw = False
+135.1309 	EXP 	instr_page18: autoDraw = False
+135.1309 	EXP 	instr_page19: autoDraw = False
+135.1309 	EXP 	instr_page20: autoDraw = False
+135.1309 	EXP 	instr_page21: autoDraw = False
+135.1309 	EXP 	instr_guide: autoDraw = True
+135.1309 	EXP 	instr_page1: autoDraw = True
+135.1309 	EXP 	instr_page2: autoDraw = True
+135.1309 	EXP 	instr_page3: autoDraw = True
+135.1309 	EXP 	instr_page4: autoDraw = True
+135.1309 	EXP 	instr_page5: autoDraw = True
+135.1309 	EXP 	instr_page6: autoDraw = True
+135.1309 	EXP 	instr_page7: autoDraw = True
+135.1309 	EXP 	instr_page8: autoDraw = True
+135.1309 	EXP 	instr_page9: autoDraw = True
+135.1309 	EXP 	instr_page10: autoDraw = True
+135.1309 	EXP 	instr_page11: autoDraw = True
+135.1309 	EXP 	instr_page12: autoDraw = True
+135.1309 	EXP 	instr_page13: autoDraw = True
+135.1309 	EXP 	instr_page14: autoDraw = True
+135.1309 	EXP 	instr_page15: autoDraw = True
+135.1309 	EXP 	instr_page16: autoDraw = True
+135.1309 	EXP 	instr_page17: autoDraw = True
+135.1309 	EXP 	instr_page18: autoDraw = True
+135.1309 	EXP 	instr_page19: autoDraw = True
+135.1309 	EXP 	instr_page20: autoDraw = True
+135.1309 	EXP 	instr_page21: autoDraw = True
+135.2802 	EXP 	New trial (rep=20, index=0): None
+135.2879 	DATA 	Keypress: right
+135.2974 	EXP 	instr_guide: autoDraw = False
+135.2974 	EXP 	instr_page1: autoDraw = False
+135.2974 	EXP 	instr_page2: autoDraw = False
+135.2974 	EXP 	instr_page3: autoDraw = False
+135.2974 	EXP 	instr_page4: autoDraw = False
+135.2974 	EXP 	instr_page5: autoDraw = False
+135.2974 	EXP 	instr_page6: autoDraw = False
+135.2974 	EXP 	instr_page7: autoDraw = False
+135.2974 	EXP 	instr_page8: autoDraw = False
+135.2974 	EXP 	instr_page9: autoDraw = False
+135.2974 	EXP 	instr_page10: autoDraw = False
+135.2974 	EXP 	instr_page11: autoDraw = False
+135.2974 	EXP 	instr_page12: autoDraw = False
+135.2974 	EXP 	instr_page13: autoDraw = False
+135.2974 	EXP 	instr_page14: autoDraw = False
+135.2974 	EXP 	instr_page15: autoDraw = False
+135.2974 	EXP 	instr_page16: autoDraw = False
+135.2974 	EXP 	instr_page17: autoDraw = False
+135.2974 	EXP 	instr_page18: autoDraw = False
+135.2974 	EXP 	instr_page19: autoDraw = False
+135.2974 	EXP 	instr_page20: autoDraw = False
+135.2974 	EXP 	instr_page21: autoDraw = False
+135.2974 	EXP 	instr_guide: autoDraw = True
+135.2974 	EXP 	instr_page1: autoDraw = True
+135.2974 	EXP 	instr_page2: autoDraw = True
+135.2974 	EXP 	instr_page3: autoDraw = True
+135.2974 	EXP 	instr_page4: autoDraw = True
+135.2974 	EXP 	instr_page5: autoDraw = True
+135.2974 	EXP 	instr_page6: autoDraw = True
+135.2974 	EXP 	instr_page7: autoDraw = True
+135.2974 	EXP 	instr_page8: autoDraw = True
+135.2974 	EXP 	instr_page9: autoDraw = True
+135.2974 	EXP 	instr_page10: autoDraw = True
+135.2974 	EXP 	instr_page11: autoDraw = True
+135.2974 	EXP 	instr_page12: autoDraw = True
+135.2974 	EXP 	instr_page13: autoDraw = True
+135.2974 	EXP 	instr_page14: autoDraw = True
+135.2974 	EXP 	instr_page15: autoDraw = True
+135.2974 	EXP 	instr_page16: autoDraw = True
+135.2974 	EXP 	instr_page17: autoDraw = True
+135.2974 	EXP 	instr_page18: autoDraw = True
+135.2974 	EXP 	instr_page19: autoDraw = True
+135.2974 	EXP 	instr_page20: autoDraw = True
+135.2974 	EXP 	instr_page21: autoDraw = True
+135.4109 	DATA 	Keypress: right
+135.4356 	EXP 	instr_guide: autoDraw = False
+135.4356 	EXP 	instr_page1: autoDraw = False
+135.4356 	EXP 	instr_page2: autoDraw = False
+135.4356 	EXP 	instr_page3: autoDraw = False
+135.4356 	EXP 	instr_page4: autoDraw = False
+135.4356 	EXP 	instr_page5: autoDraw = False
+135.4356 	EXP 	instr_page6: autoDraw = False
+135.4356 	EXP 	instr_page7: autoDraw = False
+135.4356 	EXP 	instr_page8: autoDraw = False
+135.4356 	EXP 	instr_page9: autoDraw = False
+135.4356 	EXP 	instr_page10: autoDraw = False
+135.4356 	EXP 	instr_page11: autoDraw = False
+135.4356 	EXP 	instr_page12: autoDraw = False
+135.4356 	EXP 	instr_page13: autoDraw = False
+135.4356 	EXP 	instr_page14: autoDraw = False
+135.4356 	EXP 	instr_page15: autoDraw = False
+135.4356 	EXP 	instr_page16: autoDraw = False
+135.4356 	EXP 	instr_page17: autoDraw = False
+135.4356 	EXP 	instr_page18: autoDraw = False
+135.4356 	EXP 	instr_page19: autoDraw = False
+135.4356 	EXP 	instr_page20: autoDraw = False
+135.4356 	EXP 	instr_page21: autoDraw = False
+135.4356 	EXP 	instfin_info: autoDraw = True
+135.5789 	DATA 	Keypress: right
+135.5861 	EXP 	instfin_info: autoDraw = False
+135.5861 	EXP 	tell_contr: autoDraw = True
+135.7231 	DATA 	Keypress: right
+135.8731 	DATA 	Keypress: right
+136.0066 	DATA 	Keypress: right
+136.8019 	EXP 	Created sequence: random, trialTypes=1, nReps=12, seed=None
+136.8022 	EXP 	New trial (rep=0, index=0): None
+136.8492 	DATA 	Keypress: space
+136.9262 	EXP 	tell_contr: autoDraw = False
+136.9262 	EXP 	contr_q1: autoDraw = True
+136.9262 	EXP 	contr_q2: autoDraw = True
+136.9262 	EXP 	contr_q3: autoDraw = True
+136.9262 	EXP 	contr_q4: autoDraw = True
+136.9262 	EXP 	contr_q5: autoDraw = True
+136.9262 	EXP 	contr_q6: autoDraw = True
+136.9262 	EXP 	contr_q7: autoDraw = True
+136.9262 	EXP 	contr_q8: autoDraw = True
+136.9262 	EXP 	contr_q9: autoDraw = True
+136.9262 	EXP 	contr_q10: autoDraw = True
+136.9262 	EXP 	contr_q11: autoDraw = True
+136.9262 	EXP 	contr_q12: autoDraw = True
+138.5102 	EXP 	New trial (rep=1, index=0): None
+138.5167 	DATA 	Keypress: left
+138.5247 	EXP 	contr_q1: autoDraw = False
+138.5247 	EXP 	contr_q2: autoDraw = False
+138.5247 	EXP 	contr_q3: autoDraw = False
+138.5247 	EXP 	contr_q4: autoDraw = False
+138.5247 	EXP 	contr_q5: autoDraw = False
+138.5247 	EXP 	contr_q6: autoDraw = False
+138.5247 	EXP 	contr_q7: autoDraw = False
+138.5247 	EXP 	contr_q8: autoDraw = False
+138.5247 	EXP 	contr_q9: autoDraw = False
+138.5247 	EXP 	contr_q10: autoDraw = False
+138.5247 	EXP 	contr_q11: autoDraw = False
+138.5247 	EXP 	contr_q12: autoDraw = False
+138.5247 	EXP 	contr_q1: autoDraw = True
+138.5247 	EXP 	contr_q2: autoDraw = True
+138.5247 	EXP 	contr_q3: autoDraw = True
+138.5247 	EXP 	contr_q4: autoDraw = True
+138.5247 	EXP 	contr_q5: autoDraw = True
+138.5247 	EXP 	contr_q6: autoDraw = True
+138.5247 	EXP 	contr_q7: autoDraw = True
+138.5247 	EXP 	contr_q8: autoDraw = True
+138.5247 	EXP 	contr_q9: autoDraw = True
+138.5247 	EXP 	contr_q10: autoDraw = True
+138.5247 	EXP 	contr_q11: autoDraw = True
+138.5247 	EXP 	contr_q12: autoDraw = True
+138.9098 	EXP 	New trial (rep=2, index=0): None
+138.9145 	DATA 	Keypress: right
+138.9253 	EXP 	contr_q1: autoDraw = False
+138.9253 	EXP 	contr_q2: autoDraw = False
+138.9253 	EXP 	contr_q3: autoDraw = False
+138.9253 	EXP 	contr_q4: autoDraw = False
+138.9253 	EXP 	contr_q5: autoDraw = False
+138.9253 	EXP 	contr_q6: autoDraw = False
+138.9253 	EXP 	contr_q7: autoDraw = False
+138.9253 	EXP 	contr_q8: autoDraw = False
+138.9253 	EXP 	contr_q9: autoDraw = False
+138.9253 	EXP 	contr_q10: autoDraw = False
+138.9253 	EXP 	contr_q11: autoDraw = False
+138.9253 	EXP 	contr_q12: autoDraw = False
+138.9253 	EXP 	contr_q1: autoDraw = True
+138.9253 	EXP 	contr_q2: autoDraw = True
+138.9253 	EXP 	contr_q3: autoDraw = True
+138.9253 	EXP 	contr_q4: autoDraw = True
+138.9253 	EXP 	contr_q5: autoDraw = True
+138.9253 	EXP 	contr_q6: autoDraw = True
+138.9253 	EXP 	contr_q7: autoDraw = True
+138.9253 	EXP 	contr_q8: autoDraw = True
+138.9253 	EXP 	contr_q9: autoDraw = True
+138.9253 	EXP 	contr_q10: autoDraw = True
+138.9253 	EXP 	contr_q11: autoDraw = True
+138.9253 	EXP 	contr_q12: autoDraw = True
+139.4435 	EXP 	New trial (rep=3, index=0): None
+139.4482 	DATA 	Keypress: right
+139.4591 	EXP 	contr_q1: autoDraw = False
+139.4591 	EXP 	contr_q2: autoDraw = False
+139.4591 	EXP 	contr_q3: autoDraw = False
+139.4591 	EXP 	contr_q4: autoDraw = False
+139.4591 	EXP 	contr_q5: autoDraw = False
+139.4591 	EXP 	contr_q6: autoDraw = False
+139.4591 	EXP 	contr_q7: autoDraw = False
+139.4591 	EXP 	contr_q8: autoDraw = False
+139.4591 	EXP 	contr_q9: autoDraw = False
+139.4591 	EXP 	contr_q10: autoDraw = False
+139.4591 	EXP 	contr_q11: autoDraw = False
+139.4591 	EXP 	contr_q12: autoDraw = False
+139.4591 	EXP 	contr_q1: autoDraw = True
+139.4591 	EXP 	contr_q2: autoDraw = True
+139.4591 	EXP 	contr_q3: autoDraw = True
+139.4591 	EXP 	contr_q4: autoDraw = True
+139.4591 	EXP 	contr_q5: autoDraw = True
+139.4591 	EXP 	contr_q6: autoDraw = True
+139.4591 	EXP 	contr_q7: autoDraw = True
+139.4591 	EXP 	contr_q8: autoDraw = True
+139.4591 	EXP 	contr_q9: autoDraw = True
+139.4591 	EXP 	contr_q10: autoDraw = True
+139.4591 	EXP 	contr_q11: autoDraw = True
+139.4591 	EXP 	contr_q12: autoDraw = True
+139.9109 	EXP 	New trial (rep=4, index=0): None
+139.9152 	DATA 	Keypress: left
+139.9263 	EXP 	contr_q1: autoDraw = False
+139.9263 	EXP 	contr_q2: autoDraw = False
+139.9263 	EXP 	contr_q3: autoDraw = False
+139.9263 	EXP 	contr_q4: autoDraw = False
+139.9263 	EXP 	contr_q5: autoDraw = False
+139.9263 	EXP 	contr_q6: autoDraw = False
+139.9263 	EXP 	contr_q7: autoDraw = False
+139.9263 	EXP 	contr_q8: autoDraw = False
+139.9263 	EXP 	contr_q9: autoDraw = False
+139.9263 	EXP 	contr_q10: autoDraw = False
+139.9263 	EXP 	contr_q11: autoDraw = False
+139.9263 	EXP 	contr_q12: autoDraw = False
+139.9263 	EXP 	contr_q1: autoDraw = True
+139.9263 	EXP 	contr_q2: autoDraw = True
+139.9263 	EXP 	contr_q3: autoDraw = True
+139.9263 	EXP 	contr_q4: autoDraw = True
+139.9263 	EXP 	contr_q5: autoDraw = True
+139.9263 	EXP 	contr_q6: autoDraw = True
+139.9263 	EXP 	contr_q7: autoDraw = True
+139.9263 	EXP 	contr_q8: autoDraw = True
+139.9263 	EXP 	contr_q9: autoDraw = True
+139.9263 	EXP 	contr_q10: autoDraw = True
+139.9263 	EXP 	contr_q11: autoDraw = True
+139.9263 	EXP 	contr_q12: autoDraw = True
+140.0943 	EXP 	New trial (rep=5, index=0): None
+140.0986 	DATA 	Keypress: right
+140.1098 	EXP 	contr_q1: autoDraw = False
+140.1098 	EXP 	contr_q2: autoDraw = False
+140.1098 	EXP 	contr_q3: autoDraw = False
+140.1098 	EXP 	contr_q4: autoDraw = False
+140.1098 	EXP 	contr_q5: autoDraw = False
+140.1098 	EXP 	contr_q6: autoDraw = False
+140.1098 	EXP 	contr_q7: autoDraw = False
+140.1098 	EXP 	contr_q8: autoDraw = False
+140.1098 	EXP 	contr_q9: autoDraw = False
+140.1098 	EXP 	contr_q10: autoDraw = False
+140.1098 	EXP 	contr_q11: autoDraw = False
+140.1098 	EXP 	contr_q12: autoDraw = False
+140.1098 	EXP 	contr_q1: autoDraw = True
+140.1098 	EXP 	contr_q2: autoDraw = True
+140.1098 	EXP 	contr_q3: autoDraw = True
+140.1098 	EXP 	contr_q4: autoDraw = True
+140.1098 	EXP 	contr_q5: autoDraw = True
+140.1098 	EXP 	contr_q6: autoDraw = True
+140.1098 	EXP 	contr_q7: autoDraw = True
+140.1098 	EXP 	contr_q8: autoDraw = True
+140.1098 	EXP 	contr_q9: autoDraw = True
+140.1098 	EXP 	contr_q10: autoDraw = True
+140.1098 	EXP 	contr_q11: autoDraw = True
+140.1098 	EXP 	contr_q12: autoDraw = True
+140.2441 	EXP 	New trial (rep=6, index=0): None
+140.2484 	DATA 	Keypress: left
+140.2598 	EXP 	contr_q1: autoDraw = False
+140.2598 	EXP 	contr_q2: autoDraw = False
+140.2598 	EXP 	contr_q3: autoDraw = False
+140.2598 	EXP 	contr_q4: autoDraw = False
+140.2598 	EXP 	contr_q5: autoDraw = False
+140.2598 	EXP 	contr_q6: autoDraw = False
+140.2598 	EXP 	contr_q7: autoDraw = False
+140.2598 	EXP 	contr_q8: autoDraw = False
+140.2598 	EXP 	contr_q9: autoDraw = False
+140.2598 	EXP 	contr_q10: autoDraw = False
+140.2598 	EXP 	contr_q11: autoDraw = False
+140.2598 	EXP 	contr_q12: autoDraw = False
+140.2598 	EXP 	contr_q1: autoDraw = True
+140.2598 	EXP 	contr_q2: autoDraw = True
+140.2598 	EXP 	contr_q3: autoDraw = True
+140.2598 	EXP 	contr_q4: autoDraw = True
+140.2598 	EXP 	contr_q5: autoDraw = True
+140.2598 	EXP 	contr_q6: autoDraw = True
+140.2598 	EXP 	contr_q7: autoDraw = True
+140.2598 	EXP 	contr_q8: autoDraw = True
+140.2598 	EXP 	contr_q9: autoDraw = True
+140.2598 	EXP 	contr_q10: autoDraw = True
+140.2598 	EXP 	contr_q11: autoDraw = True
+140.2598 	EXP 	contr_q12: autoDraw = True
+140.3444 	EXP 	New trial (rep=7, index=0): None
+140.3488 	DATA 	Keypress: right
+140.3597 	EXP 	contr_q1: autoDraw = False
+140.3597 	EXP 	contr_q2: autoDraw = False
+140.3597 	EXP 	contr_q3: autoDraw = False
+140.3597 	EXP 	contr_q4: autoDraw = False
+140.3597 	EXP 	contr_q5: autoDraw = False
+140.3597 	EXP 	contr_q6: autoDraw = False
+140.3597 	EXP 	contr_q7: autoDraw = False
+140.3597 	EXP 	contr_q8: autoDraw = False
+140.3597 	EXP 	contr_q9: autoDraw = False
+140.3597 	EXP 	contr_q10: autoDraw = False
+140.3597 	EXP 	contr_q11: autoDraw = False
+140.3597 	EXP 	contr_q12: autoDraw = False
+140.3597 	EXP 	contr_q1: autoDraw = True
+140.3597 	EXP 	contr_q2: autoDraw = True
+140.3597 	EXP 	contr_q3: autoDraw = True
+140.3597 	EXP 	contr_q4: autoDraw = True
+140.3597 	EXP 	contr_q5: autoDraw = True
+140.3597 	EXP 	contr_q6: autoDraw = True
+140.3597 	EXP 	contr_q7: autoDraw = True
+140.3597 	EXP 	contr_q8: autoDraw = True
+140.3597 	EXP 	contr_q9: autoDraw = True
+140.3597 	EXP 	contr_q10: autoDraw = True
+140.3597 	EXP 	contr_q11: autoDraw = True
+140.3597 	EXP 	contr_q12: autoDraw = True
+140.6613 	EXP 	New trial (rep=8, index=0): None
+140.6658 	DATA 	Keypress: left
+140.6765 	EXP 	contr_q1: autoDraw = False
+140.6765 	EXP 	contr_q2: autoDraw = False
+140.6765 	EXP 	contr_q3: autoDraw = False
+140.6765 	EXP 	contr_q4: autoDraw = False
+140.6765 	EXP 	contr_q5: autoDraw = False
+140.6765 	EXP 	contr_q6: autoDraw = False
+140.6765 	EXP 	contr_q7: autoDraw = False
+140.6765 	EXP 	contr_q8: autoDraw = False
+140.6765 	EXP 	contr_q9: autoDraw = False
+140.6765 	EXP 	contr_q10: autoDraw = False
+140.6765 	EXP 	contr_q11: autoDraw = False
+140.6765 	EXP 	contr_q12: autoDraw = False
+140.6765 	EXP 	contr_q1: autoDraw = True
+140.6765 	EXP 	contr_q2: autoDraw = True
+140.6765 	EXP 	contr_q3: autoDraw = True
+140.6765 	EXP 	contr_q4: autoDraw = True
+140.6765 	EXP 	contr_q5: autoDraw = True
+140.6765 	EXP 	contr_q6: autoDraw = True
+140.6765 	EXP 	contr_q7: autoDraw = True
+140.6765 	EXP 	contr_q8: autoDraw = True
+140.6765 	EXP 	contr_q9: autoDraw = True
+140.6765 	EXP 	contr_q10: autoDraw = True
+140.6765 	EXP 	contr_q11: autoDraw = True
+140.6765 	EXP 	contr_q12: autoDraw = True
+141.0449 	EXP 	New trial (rep=9, index=0): None
+141.0492 	DATA 	Keypress: left
+141.0603 	EXP 	contr_q1: autoDraw = False
+141.0603 	EXP 	contr_q2: autoDraw = False
+141.0603 	EXP 	contr_q3: autoDraw = False
+141.0603 	EXP 	contr_q4: autoDraw = False
+141.0603 	EXP 	contr_q5: autoDraw = False
+141.0603 	EXP 	contr_q6: autoDraw = False
+141.0603 	EXP 	contr_q7: autoDraw = False
+141.0603 	EXP 	contr_q8: autoDraw = False
+141.0603 	EXP 	contr_q9: autoDraw = False
+141.0603 	EXP 	contr_q10: autoDraw = False
+141.0603 	EXP 	contr_q11: autoDraw = False
+141.0603 	EXP 	contr_q12: autoDraw = False
+141.0603 	EXP 	contr_q1: autoDraw = True
+141.0603 	EXP 	contr_q2: autoDraw = True
+141.0603 	EXP 	contr_q3: autoDraw = True
+141.0603 	EXP 	contr_q4: autoDraw = True
+141.0603 	EXP 	contr_q5: autoDraw = True
+141.0603 	EXP 	contr_q6: autoDraw = True
+141.0603 	EXP 	contr_q7: autoDraw = True
+141.0603 	EXP 	contr_q8: autoDraw = True
+141.0603 	EXP 	contr_q9: autoDraw = True
+141.0603 	EXP 	contr_q10: autoDraw = True
+141.0603 	EXP 	contr_q11: autoDraw = True
+141.0603 	EXP 	contr_q12: autoDraw = True
+141.3783 	EXP 	New trial (rep=10, index=0): None
+141.3826 	DATA 	Keypress: right
+141.3938 	EXP 	contr_q1: autoDraw = False
+141.3938 	EXP 	contr_q2: autoDraw = False
+141.3938 	EXP 	contr_q3: autoDraw = False
+141.3938 	EXP 	contr_q4: autoDraw = False
+141.3938 	EXP 	contr_q5: autoDraw = False
+141.3938 	EXP 	contr_q6: autoDraw = False
+141.3938 	EXP 	contr_q7: autoDraw = False
+141.3938 	EXP 	contr_q8: autoDraw = False
+141.3938 	EXP 	contr_q9: autoDraw = False
+141.3938 	EXP 	contr_q10: autoDraw = False
+141.3938 	EXP 	contr_q11: autoDraw = False
+141.3938 	EXP 	contr_q12: autoDraw = False
+141.3938 	EXP 	contr_q1: autoDraw = True
+141.3938 	EXP 	contr_q2: autoDraw = True
+141.3938 	EXP 	contr_q3: autoDraw = True
+141.3938 	EXP 	contr_q4: autoDraw = True
+141.3938 	EXP 	contr_q5: autoDraw = True
+141.3938 	EXP 	contr_q6: autoDraw = True
+141.3938 	EXP 	contr_q7: autoDraw = True
+141.3938 	EXP 	contr_q8: autoDraw = True
+141.3938 	EXP 	contr_q9: autoDraw = True
+141.3938 	EXP 	contr_q10: autoDraw = True
+141.3938 	EXP 	contr_q11: autoDraw = True
+141.3938 	EXP 	contr_q12: autoDraw = True
+141.4953 	EXP 	New trial (rep=11, index=0): None
+141.4998 	DATA 	Keypress: left
+141.5107 	EXP 	contr_q1: autoDraw = False
+141.5107 	EXP 	contr_q2: autoDraw = False
+141.5107 	EXP 	contr_q3: autoDraw = False
+141.5107 	EXP 	contr_q4: autoDraw = False
+141.5107 	EXP 	contr_q5: autoDraw = False
+141.5107 	EXP 	contr_q6: autoDraw = False
+141.5107 	EXP 	contr_q7: autoDraw = False
+141.5107 	EXP 	contr_q8: autoDraw = False
+141.5107 	EXP 	contr_q9: autoDraw = False
+141.5107 	EXP 	contr_q10: autoDraw = False
+141.5107 	EXP 	contr_q11: autoDraw = False
+141.5107 	EXP 	contr_q12: autoDraw = False
+141.5107 	EXP 	contr_q1: autoDraw = True
+141.5107 	EXP 	contr_q2: autoDraw = True
+141.5107 	EXP 	contr_q3: autoDraw = True
+141.5107 	EXP 	contr_q4: autoDraw = True
+141.5107 	EXP 	contr_q5: autoDraw = True
+141.5107 	EXP 	contr_q6: autoDraw = True
+141.5107 	EXP 	contr_q7: autoDraw = True
+141.5107 	EXP 	contr_q8: autoDraw = True
+141.5107 	EXP 	contr_q9: autoDraw = True
+141.5107 	EXP 	contr_q10: autoDraw = True
+141.5107 	EXP 	contr_q11: autoDraw = True
+141.5107 	EXP 	contr_q12: autoDraw = True
+141.6252 	DATA 	Keypress: right
+141.6299 	EXP 	contr_q1: autoDraw = False
+141.6299 	EXP 	contr_q2: autoDraw = False
+141.6299 	EXP 	contr_q3: autoDraw = False
+141.6299 	EXP 	contr_q4: autoDraw = False
+141.6299 	EXP 	contr_q5: autoDraw = False
+141.6299 	EXP 	contr_q6: autoDraw = False
+141.6299 	EXP 	contr_q7: autoDraw = False
+141.6299 	EXP 	contr_q8: autoDraw = False
+141.6299 	EXP 	contr_q9: autoDraw = False
+141.6299 	EXP 	contr_q10: autoDraw = False
+141.6299 	EXP 	contr_q11: autoDraw = False
+141.6299 	EXP 	contr_q12: autoDraw = False
+141.6299 	EXP 	contrfin_info: height = 0.05
+141.6299 	EXP 	contrfin_info: height = 0.05
+141.6299 	EXP 	contrfin_info: height = 0.05
+141.6299 	EXP 	contrfin_info: text = "Control questions successfully completed. Before proceeding with the actual experiment, you will now play a view training games to get familiar with the task. When pressing 'space', the training rounds will start after three seconds"
+141.6299 	EXP 	contrfin_info: autoDraw = True
+142.9787 	DATA 	Keypress: space
+143.0025 	EXP 	Created sequence: random, trialTypes=1, nReps=11, seed=None
+143.0028 	EXP 	New trial (rep=0, index=0): None
+143.0096 	EXP 	contrfin_info: autoDraw = False
+143.0096 	EXP 	countdown3: autoDraw = True
+144.0088 	EXP 	countdown3: autoDraw = False
+144.0088 	EXP 	countdown2: autoDraw = True
+145.0096 	EXP 	countdown2: autoDraw = False
+145.0096 	EXP 	countdown1: autoDraw = True
+146.0102 	EXP 	countdown1: autoDraw = False
+146.0102 	EXP 	go: autoDraw = True
+146.9950 	EXP 	Created sequence: random, trialTypes=1, nReps=16, seed=None
+146.9952 	EXP 	New trial (rep=0, index=0): None
+147.4428 	EXP 	window1: mouseVisible = True

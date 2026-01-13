@@ -1,0 +1,5 @@
+ARCH/
+RES/ARCH/
+*.pkl
+*.ipynb
+__pycache__/
