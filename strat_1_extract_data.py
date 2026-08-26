@@ -6,237 +6,258 @@ Created on Tue Aug 15 11:38:50 2023
 @author: sergej
 """
 
-# %% # ========================================================================
-# Get requirements
+# %% ==========================================================================
+# Requirements and sample selection
 # =============================================================================
+
 import pandas as pd
 import numpy as np
 import glob
 import os
+import re
 
-# Future proof code
-# pd.set_option('future.no_silent_downcasting', True)  # Enable future behavior
-
-# Import game parammeters
 path = os.path.dirname(os.path.abspath(__file__))
 os.chdir(path)
-data_path = path + "/data_online/pavlovia/strat_task_392853_2025-03-13_22h14.55_8f7ced1d-013e-4d87-aaae-32e72a8a9931/data/"
-# Get subject names
-demographics = pd.read_csv(path + '/data_online/prolific_export_67ab68936698d3d9d8059b2e.csv')
-sbj_names = list(demographics['Participant id'])
-sbj_compl = list(demographics['Status'])
-# Already payed subjects
-old_d= set(['5eac3c1950fecd25d2d6d5ed',
-            '643970192e8d2be5b50ced4a',
-            '60cf51d3a85f8780e661ac6a',
-            '57d5ab3a722df500017f3622',
-            '5e9595109db1250009897586'])
-filtered_sbj = [x for x in sbj_names if x not in old_d]
-payed= ['677572e3d1833a082de139b0',
-        '66c3ee0c060ef644fe8cc051',
-        '5e67b68142ad85022e87275a',
-        '5640c3ff074be600115e9e40', 
-        '5c3f86e236052e00016ba692', 
-        '66b1fb04c83a801ed24a43bf', 
-        '5cfb6a6eeac4de0001c60f05',
-        '6333c1f5756acfabfde457ed', 
-        '677379e8550e9edf176e7b80', 
-        '673dfc450b2bd1b5f696ad48',
-        '647dfaca60dc6f90350e765b', 
-        '5bec8053b6b5ab00017c7349', 
-        '669828f3d7d50b5323134622', 
-        '62fb7bd5e0c65f772ce189c8', 
-        '5ea9b62d21f5961002f796d0', 
-        '673c8c2a86f12a6e2c1764a4', 
-        '66b73f9ba035651170b94c76', 
-        '5aeb063b2f05b500013028a0', 
-        '6730d9093af730fa8f4abd93', 
-        '67addf8c9533d9fc40da65b2', 
-        '60d4558116de644bde568dde', 
-        '6647551798c6f5d413f63c16', 
-        '676054ef296caad582258e02', 
-        '64401708880c30ec28b9aef4', 
-        '63d79c177448168e7afd6930', 
-        '587625efdb3e720001e233fb', 
-        '676066cffcf3f8b4093a7e26', 
-        '63d152150ad28a2b24aa507a'
-]
 
-# sys.stdout = open(os.devnull, 'w')  # block print
+# -----------------------------------------------------------------------------
+# Select dataset
+# -----------------------------------------------------------------------------
 
-# %% # ========================================================================
-# Preprocess the data
+# Choose:
+# "pilot"
+# "replication"
+
+sample = "replication"
+
+if sample not in ["pilot", "replication"]:
+    raise ValueError(
+        "sample must be either 'pilot' or 'replication'"
+    )
+
+# Pseudonymized, preprocessed data
+data_path = os.path.join(
+    path,
+    "DATA_FIN",
+    sample
+)
+
+if not os.path.isdir(data_path):
+    raise FileNotFoundError(
+        f"Data folder does not exist: {data_path}"
+    )
+
+print("=" * 60)
+print(f"Loading {sample.upper()} sample")
+print(f"Data path: {data_path}")
+print("=" * 60)
+
+
+# %% ==========================================================================
+# Load preprocessed participant data
 # =============================================================================
-datal = []  # final data sets
-names = []  # subject names of final data
-exclu = []  # meet exclusion criteria
-probl = []  # technical issues
-smeop = []  # two times same opponent
-incom = []  # incomplete data
-survi = []  # count ruvived forests
-alOne = []  # forests where sbj played alone in food state 1
-suici = []  # count Nr of times exclusion criterion is met
-espec = []  # specifications of "test exclusion trial"
-bonus = []  # calculated bonus pay
-rec_subj = []
-lp_mean_friCond = []
-lp_mean_egoCond = []
-sid = 0
 
-for itr, fle in enumerate(glob.glob(data_path + "*.csv")):
-    # Filter task name
-    task_nme = fle[len(data_path + '5b258c9ba7cee100011d8aad_'):-len("_2024-08-16_10h14.14.532.csv")]
-    # print("task name: " + str(task_nme))
-    if task_nme != "strat_task":
-        continue
-    # print("task name: " + str(task_nme))
-    ## Construct subject and file names
-    # Get subject names
-    sbj = fle[len(data_path):-len("_" + task_nme + "_2024-08-16_10h14.14.532.csv")]
-    rec_tme = fle[len(data_path + sbj + "_" + task_nme + "_"):-
-                  len(".csv")]  # time when data was recorded
-    # print(sbj)#, rec_tme)
-    # Filter out data by sbj_names
-    if sbj not in sbj_names:
-        continue
-        if sbj_compl[sbj_names.index(sbj)] != "APPROVED" and sbj_compl[sbj_names.index(sbj)] != "AWAITING REVIEW":
-            print('ups')
-            # print("===============================")
-            # print("subject: " + str(sbj))
-            # print("Invalid name/prolific ID")
-            # print("========================")
-            continue
-    sid += 1
-    
-    # print("task name: " + str(task_nme))
-    # print(data_path + sbj + "_"  + task_nme + "_" + rec_tme + ".csv")
+datal = []
+names = []
+survi = []
+trial_report = []
 
-    # Check data complete and valid
-    # =============================================================================
-    # Check if data exists
-    try:
-        dat = pd.read_csv(data_path + sbj + "_"  + task_nme + "_" + rec_tme + ".csv")
-    except:
-        continue
-    # print('current task version:', dat.iloc[0]['session'])
-    # print('subject recruited:', sbj)
+# Get all participant CSV files
+files = sorted(
+    glob.glob(
+        os.path.join(data_path, "*.csv")
+    )
+)
 
-    # print(np.max(dat['game_sets.thisN']))
-    # Filter if data incomplete 1
-    if 'game_sets.thisN' not in dat or np.max(dat['game_sets.thisN']) != 3:
+if len(files) == 0:
+    raise FileNotFoundError(
+        f"No CSV files found in {data_path}"
+    )
+
+
+for sid, fle in enumerate(files, start=1):
+
+    filename = os.path.basename(fle)
+
+    # -------------------------------------------------------------------------
+    # Extract pseudonym from filename
+    # e.g. pilot_001 or replication_001
+    # -------------------------------------------------------------------------
+
+    match = re.search(
+        rf"{sample}_\d+",
+        filename
+    )
+
+    if match is None:
+        print(
+            f"Skipping file without valid {sample} pseudonym: "
+            f"{filename}"
+        )
         continue
-    # Filter if data incomplete 2
-    blid = [dat.index[dat['game_sets.thisN'] == 2],
-            dat.index[dat['game_sets.thisN'] == 3]]
-    last_ag = dat.iloc[int(blid[0][0]):int(blid[1][0])]
-    last_ag = last_ag.dropna(subset=['forest_nr']).reset_index(drop = True)
-    last_ag = last_ag.ffill().infer_objects()  # fill missing values by forward method
-    if last_ag.iloc[-1]["forest_nr"] != 30:
-        # print("===============")
-        # print("data incomplete")
-        # print("subject: " + str(sbj))
-        # print("could be technical issues or early abort")
-        # print("========================================")
-        incom.append(sbj)
-        continue
-    # print('subject completed task:', sbj)
-    # Filter exclusion criterion
-    forced_choice = dat[(dat['current_energy_participant'] == 1) & (dat['current_energy_agent'] == 0)]
-    excl_criteria = forced_choice['participant_attacks'] == 1
-    # print('subject commited "suicide":', sum(excl_criteria))
-    # print('Nr of forced choices:', len(forced_choice))
-    if sum(excl_criteria)/len(forced_choice) > 0.4:
-        # print("==============")
-        # print("exclusion flag")
-        # print("subject: " + str(sbj))
-        # print("forced choices failed, participants commits 'suicide' too often")
-        # print("===============================================================")
-        exclu.append(sbj)   # Collect excluded subjects
-        continue
-    # List of final subjects
-    rec_subj.append(str(sbj))
-    # Add subject Nr
+
+    sbj = match.group(0)
+
+    # -------------------------------------------------------------------------
+    # Read already-preprocessed participant data
+    # -------------------------------------------------------------------------
+
+    dat = pd.read_csv(fle)
+
+    # Explicitly store pseudonymous participant ID
+    dat["subject_id"] = sbj
+
+    # Numerical subject index used by existing analyses
     dat["subj_nr"] = sid
-    # print("subject: " + str(sbj))
-    # Save info about exclusion criteria
-    espec.append([sbj, excl_criteria])
-    alOne.append(len(list(excl_criteria)))
-    suici.append(sum(excl_criteria))
-    dat['total_reward_of_player'] = [1 if dat.iloc[i]['current_day'] == 2 and dat.iloc[i]['new_state_participant'] != 0 else 0 for i in range(len(dat))]
-    
-    # Modify dataframe and count rewards
-    # =============================================================================
-    # Drop nans
-    dat = dat.dropna(subset=['forest_nr']).reset_index(drop = True)
-    # Fill nans
-    dat = dat.ffill().infer_objects()  # fill missing values by forward method
-    # print(len(dat[dat['current_day']==1]))
-    # Erase training rounds
-    dat = dat[dat['agent_type'] != "trainer"]
-    # dat = dat[dat['forest_nr'] != 1]    
-    # dat = dat[dat['forest_nr'] != 2]    
-    # dat = dat[dat['forest_nr'] != 3]   
-    # print(len(dat[dat['current_day']==1]))
-    # Overall survival rates
-    rews = {"subj_nr": dat.iloc[0]["subj_nr"],
-            "reward": len([1 for i in range(len(dat)) if dat.iloc[i]['current_day'] == 3 and dat.iloc[i]['new_state_participant'] != 0]) * 0.05 * 0.83}
-    succ = {"subj_nr": [dat.iloc[0]["subj_nr"], dat.iloc[0]["subj_nr"], dat.iloc[0]["subj_nr"]],
-            "agent_type": ['rand', 'allC', 'allD'],
-            "reward": [len([1 for i in range(len(dat)) if dat.iloc[i]['current_day'] == 3 and dat.iloc[i]['new_state_participant'] != 0 and dat.iloc[i]['agent_type'] == 'rand']),
-                       len([1 for i in range(len(dat)) if dat.iloc[i]['current_day'] == 3 and dat.iloc[i]['new_state_participant'] != 0 and dat.iloc[i]['agent_type'] == 'allC']),
-                       len([1 for i in range(len(dat)) if dat.iloc[i]['current_day'] == 3 and dat.iloc[i]['new_state_participant'] != 0 and dat.iloc[i]['agent_type'] == 'allD'])]}
-    survi.append(succ)
-    # Bonus pay to list
-    bonus.append([sbj, str(round(rews['reward'], 2))])
-    # Final data set
-    datal.append(dat)
-    os.makedirs(path + '/DATA', exist_ok=True)    # Create directory if it does not exist
-    dat.to_csv(path + '/DATA/' + task_nme + sbj + "_" + rec_tme + '.csv', index=False)
-    # Final subjects' prolific IDs
+
+    # Store subject
     names.append(sbj)
 
-# sys.stdout = sys.__stdout__ # enable print
+    # -------------------------------------------------------------------------
+    # Basic reporting
+    # -------------------------------------------------------------------------
 
-# %% # ========================================================================
-# Print details of data recording
+    trial_report.append({
+        "participant": sbj,
+        "experimental_trials": len(dat),
+        "missing_choices":
+            dat["participant_forages"].isna().sum()
+    })
+
+    # -------------------------------------------------------------------------
+    # Survival counts
+    # -------------------------------------------------------------------------
+
+    succ = {
+        "subj_nr": [sid, sid, sid],
+        "agent_type": ["rand", "allC", "allD"],
+        "reward": [
+            len(
+                dat[
+                    (dat["current_day"] == 3)
+                    & (dat["new_state_participant"] != 0)
+                    & (dat["agent_type"] == "rand")
+                ]
+            ),
+            len(
+                dat[
+                    (dat["current_day"] == 3)
+                    & (dat["new_state_participant"] != 0)
+                    & (dat["agent_type"] == "allC")
+                ]
+            ),
+            len(
+                dat[
+                    (dat["current_day"] == 3)
+                    & (dat["new_state_participant"] != 0)
+                    & (dat["agent_type"] == "allD")
+                ]
+            )
+        ]
+    }
+
+    survi.append(succ)
+
+    # Add participant dataframe to combined dataset
+    datal.append(dat)
+
+
+# -----------------------------------------------------------------------------
+# Combine subjects
+# -----------------------------------------------------------------------------
+
+if len(datal) == 0:
+    raise RuntimeError(
+        f"No valid {sample} participant files were loaded."
+    )
+
+datall = pd.concat(
+    datal,
+    axis=0
+).reset_index(drop=True)
+
+datall = datall.ffill().infer_objects()
+
+
+# -----------------------------------------------------------------------------
+# Dataset overview
+# -----------------------------------------------------------------------------
+
+print()
+print("=" * 60)
+print(f"{sample.upper()} DATASET")
+print("=" * 60)
+
+print(f"Participants loaded: {len(names)}")
+print(f"Rows loaded: {len(datall)}")
+
+if len(trial_report) > 0:
+
+    report_df = pd.DataFrame(trial_report)
+
+    print(
+        "Missing responses: "
+        f"{report_df['missing_choices'].sum()}"
+    )
+
+print("=" * 60)
+
+# %% ==========================================================================
+# Final trial inclusion for computational analyses
 # =============================================================================
-print("============================================")
-print("============================================")
-print("Data overview")
-print("recorded N:", len(names) + len(exclu) + len(smeop) + len(probl) + len(incom))
-print("valid subj:", len(names))
-print("excluded N:", len(exclu))
-print("technical problems:", len(probl))
-print("problem with agent:", len(smeop))
-print("early abort:", len(incom))
-print("============================================")
-print("============================================")
 
-print("Following data sets were incomplete or missing")
-for nme in sbj_names:
-    if nme not in names and nme not in exclu:
-        print(nme)
-print("============================================")
+n_before_agent_death_filter = len(datall)
 
-print("Valid recorded subjects")
-for i in range(len(bonus)):
-    print(names[i])
-print("============================================")
-print("Pending bonus payment")
-for i in range(len(bonus)):
-    if bonus[i][0] not in payed:
-        print(bonus[i][0] + ", " + str(bonus[i][1]))
-if set([bonus[i][0] for i in range(len(bonus))]).issubset(set(payed)) == True:
-    print(np.nan)
-print("============================================")
+excluded_agent_dead = datall["current_energy_agent"] == 0
+n_agent_dead_excluded = excluded_agent_dead.sum()
 
-datall = pd.concat(datal, axis=0).reset_index(drop=True)
-datall = datall.ffill().infer_objects()  # fill missing values by forward method
+datall = datall.loc[~excluded_agent_dead].copy()
 
-# %% # ========================================================================
-# Filter data of interest
-# =============================================================================
-datall = datall[datall["current_energy_agent"] != 0]
+n_final_analysis_trials = len(datall)
+
+trials_per_subject = (
+    datall.groupby("subj_nr")
+          .size()
+)
+
+print("\n" + "=" * 60)
+print("TASK COMPLETION AND TRIAL INCLUSION")
+print("=" * 60)
+print(f"Complete participants included: {len(names)}")
+print()
+print(f"Experimental trials before analysis filter: "
+      f"{n_before_agent_death_filter}")
+print(f"Trials excluded because agent energy = 0: "
+      f"{n_agent_dead_excluded}")
+print(f"Final analysis trials: {n_final_analysis_trials}")
+print()
+print(
+    "Final trials per participant: "
+    f"M = {trials_per_subject.mean():.2f}, "
+    f"SD = {trials_per_subject.std(ddof=1):.2f}, "
+    f"range = [{trials_per_subject.min()}, "
+    f"{trials_per_subject.max()}]"
+)
+
+if len(trial_report) > 0:
+    report_df = pd.DataFrame(trial_report)
+
+    print(
+        "Missing responses across included participants: "
+        f"{report_df['missing_choices'].sum()}"
+    )
+
+print("=" * 60)
+
+print(
+    f"Theoretical maximum trials for included participants: "
+    f"{len(names) * 270}"
+)
+
+print(
+    f"Trials not reached because games terminated early / "
+    f"task structure: "
+    f"{len(names) * 270 - n_before_agent_death_filter}"
+)
 
 # %% # ========================================================================
 # Get response types and MDP values
@@ -275,7 +296,7 @@ datrew = pd.concat([pd.DataFrame.from_dict(survi[i]) for i in range(len(survi))]
 datrew['agent type'] = datrew['agent_type']
 datrew = datrew.rename(columns={"reward": "survival"})
 
-# Compute some preliminary results
+# %% # Compute some preliminary results
 if __name__ == '__main__':
     print()
     print()
@@ -285,7 +306,7 @@ if __name__ == '__main__':
     print()
     print()
 
-    # %% # ========================================================================
+    # =============================================================================
     # Aggregate across all features (including time)
     # =============================================================================
     import seaborn as sns
@@ -323,7 +344,7 @@ if __name__ == '__main__':
     for ax in g.axes.flat:
         ax.tick_params(axis="both", labelsize=14)  # Increase both x and y tick labels
 
-    # %% # ========================================================================
+    # =============================================================================
     # First day: check sampling of initial states
     # =============================================================================
     # Filter day 1
@@ -357,7 +378,7 @@ if __name__ == '__main__':
     for ax in g.axes.flat:
         ax.tick_params(axis="both", labelsize=14)  # Increase both x and y tick labels
 
-    # %% # ========================================================================
+    # =============================================================================
     # First day: marginal effects across all features
     # =============================================================================
     from statsmodels.formula.api import ols
@@ -396,7 +417,7 @@ if __name__ == '__main__':
     print("Testing marginal effects across all features")
     print(anova_table)
 
-    # %% # ========================================================================
+    # =============================================================================
     # All days: test OP vs. other features
     # =============================================================================
     from sklearn.linear_model import LogisticRegression

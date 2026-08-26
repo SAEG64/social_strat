@@ -1,8 +1,0 @@
-﻿go_consent.keys,go_consent.rt,go_consent.duration,participant,session,date,expName,psychopyVersion,OS,frameRate,get_consent.keys,get_consent.rt,get_consent.duration,go_instr.keys,go_instr.rt,go_instr.duration,instr_swipe.keys,instr_swipe.rt,instr_swipe.duration,instructions.thisRepN,instructions.thisTrialN,instructions.thisN,instructions.thisIndex,instructions.ran
-space,4.6136,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,,,,,,,,,,,
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,space,5.7957,,,,,,,,,,,,
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,space,10.8514,,,,,,,,,
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,,,,right,440.8115,,0,0,0,0,1
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,,,,right,100.0796,,1,0,1,0,1
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,,,,right,23.2747,,2,0,2,0,1
-,,,5ef981cf234db67251c1e0d7,ts02,2025-02-12_08h55.32.247,strat_task,2023.1.3,Win32,59.88023952,,,,,,,right,28.0708,,3,0,3,0,1
