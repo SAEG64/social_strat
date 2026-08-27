@@ -18,7 +18,7 @@ Participants interacted with three computer-controlled opponents:
 
 The primary computational analyses compare:
 
-1. a normative MDP-derived Delta-Q model,
+1. a normative MDP-derived Delta-Q model (see folder optimal_policy_computation),
 2. a belief-dependent Delta-Q learner,
 3. a compressed feature learner in which belief modulates weather and belief certainty modulates self-energy.
 
